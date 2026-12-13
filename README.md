@@ -53,7 +53,7 @@ starting cash $10,000, one share at a time:
   trained on, which says nothing about future trading.
 - Out of sample, the agent lost less than buy-and-hold in all six seeds, but it never made money. 2022 was a falling
   year for AAPL, so the edge comes from holding the stock less often, not from predicting moves; on a rising test year
-  the same behaviour would lag buy-and-hold.
+  the same behaviour would likely lag buy-and-hold (not tested here).
 
 ### Fixes compared with the first version of the script
 
