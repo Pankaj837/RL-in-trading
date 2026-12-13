@@ -70,4 +70,4 @@ This week serves as the **final assignment and project milestone**.
 ---
 
 ## **Status**
-This repository contains content **up to Week 4 (final project)**.  
+This repository contains content **up to Week 4 (final project)**.

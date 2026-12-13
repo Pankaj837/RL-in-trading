@@ -1,89 +1,45 @@
-# RL-in-trading
+# Reinforcement Learning in Trading (WiDS)
 
-This repository documents my week-by-week progress on the WiDS: Reinforcement Learning in Trading project. It contains concise weekly reports and solved problems for Weeks 1–4, along with key results and next steps, culminating in a final applied RL project in trading.
+![Python](https://img.shields.io/badge/Python-3.10+-3776AB?logo=python&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?logo=numpy&logoColor=white)
+![Gym](https://img.shields.io/badge/OpenAI-Gym-0081A5)
+![yfinance](https://img.shields.io/badge/data-yfinance-6001D2)
+![License](https://img.shields.io/badge/License-MIT-green)
 
-## Project goal
+My week-by-week work for the **WiDS project "Reinforcement Learning in Trading"**: from Python and NumPy foundations,
+through multi-armed bandits and MDPs, to a **tabular Q-learning agent that trades a real stock** and is benchmarked
+against buy-and-hold.
 
-Build a solid practical understanding of reinforcement learning and related tools, then apply those ideas to simple decision-making tasks with a view toward trading-related problems.
+## Final project — Q-learning trading agent ([`week4/final-project.py`](week4/final-project.py))
 
-## Repo layout
+- **Data:** daily AAPL closing prices, 2018–2022, downloaded with `yfinance`
+- **Environment:** a custom trading environment; the state is the current price and whether a share is held, the
+  actions are **Hold / Buy / Sell**, and the reward is the change in portfolio value
+- **Agent:** tabular Q-learning with Bellman updates and an ε-greedy policy (ε = 0.1), trained for 200 episodes
+- **Evaluation:** the trained agent runs greedily (no exploration) and its final portfolio value is compared with a
+  **buy-and-hold** baseline
+- **Takeaway:** tabular Q-learning struggles with noisy, continuous market data; the natural next steps are function
+  approximation (deep RL), technical-indicator features, risk-aware rewards and an out-of-sample test period
 
+Write-up: [`week4/week4.md`](week4/week4.md)
+
+## Weekly progress
+
+| Week | Topics | Code | Notes |
+|---|---|---|---|
+| 1 | Python for data work, NumPy broadcasting and vectorization, Pandas, Matplotlib | [`week1-numpy_assignment.py`](week1/week1-numpy_assignment.py), [`week1-pythonpractice.py`](week1/week1-pythonpractice.py) | [`week1.md`](week1/week1.md) |
+| 2 | Exploration vs exploitation, multi-armed bandits (Sutton & Barto ch. 1–2), greedy vs ε-greedy | [`work_on_bandits.py`](week2/work_on_bandits.py) | [`week2.md`](week2/week2.md) |
+| 3 | MDPs, value and policy iteration, Gym environments, financial time series (close, adjusted close, rolling means, dividends) | [`Assignment3.py`](week3/Assignment3.py) | [`week3.md`](week3/week3.md) |
+| 4 | Q-learning trading agent vs buy-and-hold (final project) | [`final-project.py`](week4/final-project.py) | [`week4.md`](week4/week4.md) |
+
+## Run it
+
+```bash
+pip install -r requirements.txt
+python week2/work_on_bandits.py
+python week4/final-project.py      # downloads AAPL prices, trains the agent, compares with buy-and-hold
 ```
-RL-in-Trading-WiDS
-├── README.md                        
-├── Week1
-│   ├── Week1.md             
-│   └── solutions          
-├── Week2
-│   ├── Week2.md
-│   └── solutions
-├── Week3
-│   ├── Week3.md
-│   └── solutions
-├── Week4
-    ├── Week4.md
-    └── solutions
-```
 
-Each `WeekX.md` will contain:
+## License
 
-* short overview of the week
-* topics covered and why they matter
-* problems/assignments solved 
-* key results and figures 
-
-The `solutions/` folder holds compact code files or short notes that implement the solved problems for that week.
-
-## What to expect 
-
-**Week 1 — Foundations**
-
-* Python essentials for data work (types, control flow, functions)
-* NumPy basics: arrays, broadcasting, vectorized ops
-* Pandas basics: loading and inspecting tabular data
-* Matplotlib basics: simple plots and saving figures
-* Short exercises for algorithmic thinking and debugging
-
-**Week 2 — Reinforcement Learning (Bandits)**
-
-* Reinforcement learning intro and exploration vs exploitation
-* Multi-armed bandit problem (Sutton & Barto — Ch.1–2)
-* Implementations: greedy and ε-greedy policies
-* Experimental comparison and interpretation of rewards
-
-**Week 3 — MDPs & Practical RL**
-
-* Markov Decision Processes: states, actions, rewards, transitions
-* Value-based methods and basic planning algorithms (value iteration / policy iteration)
-* Practical notes on extracting and interpreting financial time-series (close, adj close, rolling mean, dividends)
-* Assignment-based exercises from Grokking / course materials
-
-**Week 4 — Reinforcement Learning Trading Agent (Final Project)**
-
-- Built a **custom trading environment** using historical stock price data
-- Implemented a **tabular Q-learning agent** with Buy / Sell / Hold actions
-- Trained the agent using ε-greedy exploration
-- Evaluated performance on unseen data
-- Benchmarked against a **Buy-and-Hold baseline**
-- Analyzed strengths and limitations of tabular RL in financial markets
-
-## Dependencies (summary)
-
-Common libraries used across weeks (listed here for convenience):
-
-* `numpy`, `pandas`, `matplotlib`
-* `jupyter` (for interactive exploration)
-* `yfinance`
-* `torch` / `gym` for advanced RL experiments
-
-
-## How to review the work
-
-1. Open `WeekX/WeekX.md` to read the weekly summary and findings.
-2. Check `WeekX/solutions/` for minimal runnable code or short scripts that implement the solved problems.
-
-## Status & next steps
-
-* This repository contains the completed work for Weeks 1, 2, 3 and 4 of the WiDS project.
-* The repository is submitted as a Final report 
-
+[MIT](LICENSE)
