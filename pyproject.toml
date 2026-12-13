@@ -1,0 +1,30 @@
+[project]
+name = "rl-in-trading"
+version = "1.0.0"
+description = "WiDS 'Reinforcement Learning in Trading': bandits, MDPs and a tabular Q-learning trading agent"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+
+[tool.ruff]
+line-length = 120
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "N", "NPY"]
+ignore = [
+    "N806",  # Q / N / P are the standard RL symbols for Q-tables, counts and transition tables
+    "N803",  # same, for arguments (Q, Q1)
+    "N999",  # week-numbered script names (week1-numpy_assignment.py, Assignment3.py) are kept as submitted
+]
+
+[tool.ruff.lint.isort]
+known-first-party = ["final_project", "work_on_bandits", "Assignment3"]
+
+[tool.ruff.lint.per-file-ignores]
+"week1/*.py" = ["NPY002"]  # the NumPy exercises deliberately use the legacy np.random API
+"tests/*.py" = ["N813"]    # `import Assignment3 as a3`
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["week2", "week3", "week4"]
+addopts = "-q"
