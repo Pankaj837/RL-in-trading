@@ -280,7 +280,7 @@ def format_report(reports: list[PeriodReport], initial_cash: float) -> str:
         for name, res in (("RL agent", rep.agent), ("Buy-and-hold", rep.baseline)):
             pnl = res.final_value - initial_cash
             lines.append(f"  {name:<13} final portfolio value: {res.final_value:,.2f}  (P&L {pnl:+,.2f}, "
-                         f"{res.n_trades} trades)")
+                         f"{res.n_trades} trade{'' if res.n_trades == 1 else 's'})")
     return "\n".join(lines)
 
 
