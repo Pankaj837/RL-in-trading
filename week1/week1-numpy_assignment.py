@@ -28,8 +28,8 @@ print(EYE)
 ## Reshape / Transpose / Flatten
 y = np.array([[1,2,3],
               [4,5,6]])
-## Transpose using reshape
-y_transpose = y.reshape(3,2)
+## Transpose (note: y.reshape(3, 2) is NOT a transpose - it keeps row-major order and gives [[1,2],[3,4],[5,6]])
+y_transpose = y.T
 print(y_transpose)
 ## Flatten using reshape
 y_flattened = y.reshape(-1)
@@ -63,7 +63,7 @@ print(arr1[0:4:1])
 print(arr1[0:4:2])
 print(arr1[::-1])
 
-## slicing of multi-dimensional arrays 
+## slicing of multi-dimensional arrays
 arr = np.arange(40).reshape(4,-1)
 print(arr)
 print(arr[1:4, 2:5])
@@ -109,7 +109,7 @@ print(arr.mean())
 print(arr.std())
 print(arr.min())
 
-## Multidimensional array 
+## Multidimensional array
 arr = np.array([[1,2,9],
                 [3,4,5],
                 [-3,8,7]])
@@ -132,17 +132,15 @@ arr_square = arr ** 2
 print(arr_square)
 
 ## some more operators
-import numpy as np
-
 arr = np.arange(12).reshape(3,4)
 
 print(arr)
-print(arr + 1)    
-print(arr - 1)    
-print(arr * 2)     
-print(arr / 2)     
-print(arr // 2)    
-print(arr ** 3)    
+print(arr + 1)
+print(arr - 1)
+print(arr * 2)
+print(arr / 2)
+print(arr // 2)
+print(arr ** 3)
 
 ## Broadcasting with 1D array
 arr1 = np.array([1, 2, 3, 4])
@@ -159,9 +157,3 @@ arr2 = np.arange(4)
 print(arr1)
 print(arr2)
 print(arr1 + arr2)
-
-
-
-
-
-
