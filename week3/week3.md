@@ -28,10 +28,12 @@ Week 3 focused on the mathematical formulation of Reinforcement Learning problem
 
 ---
 
-### **Assignment Work**
-- Applied MDP concepts through structured problems
-- Implemented value-based reasoning in controlled environments
-- Reinforced theoretical understanding through coding exercises
+### **Assignment Work** ([`Assignment3.py`](Assignment3.py))
+- Wrote the **Slippery Walk Five** MDP by hand as a transition table `{state: {action: [(prob, next_state, reward, done)]}}`
+- Extracted the **FrozenLake-v1** (4x4, slippery) transition table from Gymnasium into the same format
+- Checked both tables (probabilities sum to 1) and solved them with **value iteration**: the optimal Slippery Walk
+  policy is "Right" in every non-terminal state (V* from 0.668 next to the left end to 0.997 next to the goal, γ = 1),
+  and the FrozenLake start state has V* = 0.542 at γ = 0.99
 
 ---
 

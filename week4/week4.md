@@ -16,25 +16,26 @@ This week serves as the **final assignment and project milestone**.
 ---
 
 ### **2. Custom Trading Environment**
-- Designed a custom environment mimicking a trading setup
-- State includes:
-  - Current stock price
-  - Stock holding status (0 or 1)
+- Designed a custom environment mimicking a trading setup: long-only, one share at a time, $10,000 starting cash
 - Actions:
   - **Hold**
-  - **Buy**
-  - **Sell**
-- Reward defined as change in portfolio value
+  - **Buy** (only when not holding)
+  - **Sell** (only when holding)
+- An action chosen on day *t* is filled at the day-*t* close; the reward is the change in portfolio value from day
+  *t* to day *t + 1*
+- State: the stock holding status (0 or 1) plus either
+  - the trading-day index (`--state time`, the original setup), or
+  - past-price features: 5-day momentum bucket and price vs its 20-day moving average (`--state features`)
 
 ---
 
 ### **3. Q-Learning Agent**
 - Tabular Q-learning implementation
 - Parameters:
-  - Learning rate (α)
-  - Discount factor (γ)
-  - Exploration rate (ε)
-- ε-greedy policy used during training
+  - Learning rate α = 0.1
+  - Discount factor γ = 0.95
+  - Exploration rate ε = 0.1
+- ε-greedy policy used during training, 200 episodes, seeded random number generator
 
 ---
 
@@ -49,6 +50,8 @@ This week serves as the **final assignment and project milestone**.
 - Trained agent evaluated **without exploration**
 - Final portfolio value computed
 - Performance compared against a baseline strategy
+- By default the agent is evaluated on the same period it was trained on (in-sample); `--split-date` trains on the
+  earlier part of the data and tests on the later part (out-of-sample, `features` state only)
 
 ---
 
@@ -68,6 +71,12 @@ This week serves as the **final assignment and project milestone**.
   - Risk-aware reward functions
 
 ---
+
+## **How to run**
+```bash
+python week4/final_project.py                                            # AAPL 2018-2022, in-sample
+python week4/final_project.py --state features --split-date 2022-01-01   # out-of-sample test on 2022
+```
 
 ## **Status**
 This repository contains content **up to Week 4 (final project)**.

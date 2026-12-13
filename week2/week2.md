@@ -40,15 +40,28 @@ The bandit problem was studied using examples from **Sutton and Barto (Chapters 
 ---
 
 ## **Algorithms Implemented**  
-- **Greedy** action selection  
+- **Greedy** action selection (ties broken at random)  
 - **Epsilon-greedy** action selection  
+- **Optimistic initial values** (greedy with Q1 = 5)  
+- **UCB** (upper confidence bound, c = 2)  
 - Reward estimation using incremental averaging  
 
-Both algorithms were implemented and tested on the same bandit environment.
+All strategies are implemented in [`work_on_bandits.py`](work_on_bandits.py) and compared on the same 10-armed testbed.
 
 ---
 
 ## **Experiments & Observations**  
+Output of `python week2/work_on_bandits.py` (10-armed testbed with arm means drawn from N(0, 1), 200 runs x 1000
+steps, seed 0; metrics averaged over the last 500 steps of each run):
+
+| Strategy | Avg reward | % optimal action |
+|---|---:|---:|
+| Greedy | 0.981 | 27.5% |
+| ε-greedy (ε = 0.01) | 1.312 | 58.9% |
+| ε-greedy (ε = 0.1) | 1.359 | 76.8% |
+| Optimistic greedy (Q1 = 5) | 1.380 | 67.0% |
+| UCB (c = 2) | 1.551 | 84.5% |
+
 - **Greedy policy** performs well initially but can fail if early estimates are misleading  
 - **Epsilon-greedy policy** achieves better long-term performance due to exploration  
 - Even small exploration (**small ε**) significantly improves average reward  
