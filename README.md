@@ -36,8 +36,24 @@ python week4/final_project.py --ticker MSFT --episodes 500 --seed 1 --plot equit
 python week4/final_project.py --help                                     # all options
 ```
 
-The script prints the agent's and the baseline's final portfolio value, P&L and number of trades for each period. No
-results are committed because they depend on the downloaded prices; run it to reproduce them.
+The script prints the agent's and the baseline's final portfolio value, P&L and number of trades for each period.
+
+### Results
+
+AAPL, prices downloaded with `yfinance` on 2026-12-14 (adjusted closes, so later downloads can differ slightly),
+starting cash $10,000, one share at a time:
+
+| Setup | Period | RL agent P&L | Buy-and-hold P&L |
+|---|---|---:|---:|
+| Original (`time` state, seed 42), in-sample | 2018-2022 | +$799.18 (523 trades) | +$87.35 |
+| `features` state, out-of-sample, seed 42 | test 2022 | −$12.63 (22 trades) | −$50.10 |
+| `features` state, out-of-sample, seeds 0-4 | test 2022 | −$8.76 to −$45.40 | −$50.10 |
+
+- The in-sample number is memorization: the time-indexed agent learns what to do on each specific date it was
+  trained on, which says nothing about future trading.
+- Out of sample, the agent lost less than buy-and-hold in all six seeds, but it never made money. 2022 was a falling
+  year for AAPL, so the edge comes from holding the stock less often, not from predicting moves; on a rising test year
+  the same behaviour would lag buy-and-hold.
 
 ### Fixes compared with the first version of the script
 
