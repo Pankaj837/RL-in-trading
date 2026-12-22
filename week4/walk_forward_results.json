@@ -1,0 +1,3541 @@
+{
+ "summary": {
+  "all": {
+   "stock_years": 70,
+   "agent": 4.62,
+   "buy_and_hold": 19.23,
+   "same_exposure": 3.37,
+   "exposure": 0.16,
+   "trades": 55.99,
+   "beats_buy_and_hold": 15,
+   "beats_same_exposure": 43
+  },
+  "rising": {
+   "stock_years": 56,
+   "agent": 5.83,
+   "buy_and_hold": 27.18,
+   "same_exposure": 4.75,
+   "exposure": 0.16,
+   "trades": 54.94,
+   "beats_buy_and_hold": 2,
+   "beats_same_exposure": 33
+  },
+  "falling": {
+   "stock_years": 14,
+   "agent": -0.22,
+   "buy_and_hold": -12.57,
+   "same_exposure": -2.12,
+   "exposure": 0.16,
+   "trades": 60.21,
+   "beats_buy_and_hold": 13,
+   "beats_same_exposure": 10
+  },
+  "timing_skill": 1.24,
+  "timing_skill_95ci": [
+   0.06,
+   2.54
+  ]
+ },
+ "rows": [
+  {
+   "ticker": "AAPL",
+   "year": 2012,
+   "seed": 0,
+   "agent": -17.31,
+   "buy_and_hold": 30.56,
+   "same_exposure": 3.19,
+   "exposure": 0.104,
+   "trades": 18
+  },
+  {
+   "ticker": "AAPL",
+   "year": 2012,
+   "seed": 1,
+   "agent": -3.56,
+   "buy_and_hold": 30.56,
+   "same_exposure": 11.54,
+   "exposure": 0.378,
+   "trades": 178
+  },
+  {
+   "ticker": "AAPL",
+   "year": 2012,
+   "seed": 2,
+   "agent": 4.47,
+   "buy_and_hold": 30.56,
+   "same_exposure": 11.54,
+   "exposure": 0.378,
+   "trades": 181
+  },
+  {
+   "ticker": "AAPL",
+   "year": 2012,
+   "seed": 3,
+   "agent": -2.64,
+   "buy_and_hold": 30.56,
+   "same_exposure": 6.75,
+   "exposure": 0.221,
+   "trades": 106
+  },
+  {
+   "ticker": "AAPL",
+   "year": 2012,
+   "seed": 4,
+   "agent": -14.56,
+   "buy_and_hold": 30.56,
+   "same_exposure": 4.42,
+   "exposure": 0.145,
+   "trades": 18
+  },
+  {
+   "ticker": "AAPL",
+   "year": 2013,
+   "seed": 0,
+   "agent": 9.56,
+   "buy_and_hold": 4.75,
+   "same_exposure": 1.4,
+   "exposure": 0.295,
+   "trades": 48
+  },
+  {
+   "ticker": "AAPL",
+   "year": 2013,
+   "seed": 1,
+   "agent": -4.77,
+   "buy_and_hold": 4.75,
+   "same_exposure": 0.44,
+   "exposure": 0.092,
+   "trades": 40
+  },
+  {
+   "ticker": "AAPL",
+   "year": 2013,
+   "seed": 2,
+   "agent": 0.0,
+   "buy_and_hold": 4.75,
+   "same_exposure": 0.0,
+   "exposure": 0.0,
+   "trades": 0
+  },
+  {
+   "ticker": "AAPL",
+   "year": 2013,
+   "seed": 3,
+   "agent": 0.0,
+   "buy_and_hold": 4.75,
+   "same_exposure": 0.0,
+   "exposure": 0.0,
+   "trades": 0
+  },
+  {
+   "ticker": "AAPL",
+   "year": 2013,
+   "seed": 4,
+   "agent": 0.0,
+   "buy_and_hold": 4.75,
+   "same_exposure": 0.0,
+   "exposure": 0.0,
+   "trades": 0
+  },
+  {
+   "ticker": "AAPL",
+   "year": 2014,
+   "seed": 0,
+   "agent": 0.0,
+   "buy_and_hold": 42.63,
+   "same_exposure": 0.0,
+   "exposure": 0.0,
+   "trades": 0
+  },
+  {
+   "ticker": "AAPL",
+   "year": 2014,
+   "seed": 1,
+   "agent": 3.36,
+   "buy_and_hold": 42.63,
+   "same_exposure": 8.36,
+   "exposure": 0.196,
+   "trades": 56
+  },
+  {
+   "ticker": "AAPL",
+   "year": 2014,
+   "seed": 2,
+   "agent": -1.43,
+   "buy_and_hold": 42.63,
+   "same_exposure": 12.79,
+   "exposure": 0.3,
+   "trades": 87
+  },
+  {
+   "ticker": "AAPL",
+   "year": 2014,
+   "seed": 3,
+   "agent": 40.17,
+   "buy_and_hold": 42.63,
+   "same_exposure": 18.59,
+   "exposure": 0.436,
+   "trades": 78
+  },
+  {
+   "ticker": "AAPL",
+   "year": 2014,
+   "seed": 4,
+   "agent": 0.0,
+   "buy_and_hold": 42.63,
+   "same_exposure": 0.0,
+   "exposure": 0.0,
+   "trades": 0
+  },
+  {
+   "ticker": "AAPL",
+   "year": 2015,
+   "seed": 0,
+   "agent": -9.72,
+   "buy_and_hold": -2.08,
+   "same_exposure": -0.84,
+   "exposure": 0.402,
+   "trades": 202
+  },
+  {
+   "ticker": "AAPL",
+   "year": 2015,
+   "seed": 1,
+   "agent": -8.84,
+   "buy_and_hold": -2.08,
+   "same_exposure": -0.36,
+   "exposure": 0.171,
+   "trades": 86
+  },
+  {
+   "ticker": "AAPL",
+   "year": 2015,
+   "seed": 2,
+   "agent": 0.27,
+   "buy_and_hold": -2.08,
+   "same_exposure": -0.27,
+   "exposure": 0.131,
+   "trades": 62
+  },
+  {
+   "ticker": "AAPL",
+   "year": 2015,
+   "seed": 3,
+   "agent": 0.27,
+   "buy_and_hold": -2.08,
+   "same_exposure": -0.27,
+   "exposure": 0.131,
+   "trades": 62
+  },
+  {
+   "ticker": "AAPL",
+   "year": 2015,
+   "seed": 4,
+   "agent": -0.19,
+   "buy_and_hold": -2.08,
+   "same_exposure": -0.6,
+   "exposure": 0.287,
+   "trades": 68
+  },
+  {
+   "ticker": "AAPL",
+   "year": 2016,
+   "seed": 0,
+   "agent": -0.92,
+   "buy_and_hold": 12.38,
+   "same_exposure": 1.04,
+   "exposure": 0.084,
+   "trades": 42
+  },
+  {
+   "ticker": "AAPL",
+   "year": 2016,
+   "seed": 1,
+   "agent": 0.0,
+   "buy_and_hold": 12.38,
+   "same_exposure": 0.0,
+   "exposure": 0.0,
+   "trades": 0
+  },
+  {
+   "ticker": "AAPL",
+   "year": 2016,
+   "seed": 2,
+   "agent": 0.0,
+   "buy_and_hold": 12.38,
+   "same_exposure": 0.0,
+   "exposure": 0.0,
+   "trades": 0
+  },
+  {
+   "ticker": "AAPL",
+   "year": 2016,
+   "seed": 3,
+   "agent": 7.87,
+   "buy_and_hold": 12.38,
+   "same_exposure": 4.01,
+   "exposure": 0.324,
+   "trades": 104
+  },
+  {
+   "ticker": "AAPL",
+   "year": 2016,
+   "seed": 4,
+   "agent": 0.36,
+   "buy_and_hold": 12.38,
+   "same_exposure": 0.3,
+   "exposure": 0.024,
+   "trades": 12
+  },
+  {
+   "ticker": "AAPL",
+   "year": 2017,
+   "seed": 0,
+   "agent": 14.09,
+   "buy_and_hold": 48.04,
+   "same_exposure": 7.91,
+   "exposure": 0.165,
+   "trades": 82
+  },
+  {
+   "ticker": "AAPL",
+   "year": 2017,
+   "seed": 1,
+   "agent": 0.0,
+   "buy_and_hold": 48.04,
+   "same_exposure": 0.0,
+   "exposure": 0.0,
+   "trades": 0
+  },
+  {
+   "ticker": "AAPL",
+   "year": 2017,
+   "seed": 2,
+   "agent": 10.59,
+   "buy_and_hold": 48.04,
+   "same_exposure": 9.65,
+   "exposure": 0.201,
+   "trades": 76
+  },
+  {
+   "ticker": "AAPL",
+   "year": 2017,
+   "seed": 3,
+   "agent": 24.07,
+   "buy_and_hold": 48.04,
+   "same_exposure": 14.47,
+   "exposure": 0.301,
+   "trades": 36
+  },
+  {
+   "ticker": "AAPL",
+   "year": 2017,
+   "seed": 4,
+   "agent": 0.0,
+   "buy_and_hold": 48.04,
+   "same_exposure": 0.0,
+   "exposure": 0.0,
+   "trades": 0
+  },
+  {
+   "ticker": "AAPL",
+   "year": 2018,
+   "seed": 0,
+   "agent": 1.33,
+   "buy_and_hold": -7.05,
+   "same_exposure": -0.37,
+   "exposure": 0.052,
+   "trades": 26
+  },
+  {
+   "ticker": "AAPL",
+   "year": 2018,
+   "seed": 1,
+   "agent": -8.1,
+   "buy_and_hold": -7.05,
+   "same_exposure": -1.33,
+   "exposure": 0.188,
+   "trades": 92
+  },
+  {
+   "ticker": "AAPL",
+   "year": 2018,
+   "seed": 2,
+   "agent": 15.67,
+   "buy_and_hold": -7.05,
+   "same_exposure": -1.89,
+   "exposure": 0.268,
+   "trades": 47
+  },
+  {
+   "ticker": "AAPL",
+   "year": 2018,
+   "seed": 3,
+   "agent": -2.21,
+   "buy_and_hold": -7.05,
+   "same_exposure": -1.33,
+   "exposure": 0.188,
+   "trades": 94
+  },
+  {
+   "ticker": "AAPL",
+   "year": 2018,
+   "seed": 4,
+   "agent": -5.95,
+   "buy_and_hold": -7.05,
+   "same_exposure": -1.33,
+   "exposure": 0.188,
+   "trades": 94
+  },
+  {
+   "ticker": "AAPL",
+   "year": 2019,
+   "seed": 0,
+   "agent": 6.83,
+   "buy_and_hold": 88.74,
+   "same_exposure": 1.77,
+   "exposure": 0.02,
+   "trades": 10
+  },
+  {
+   "ticker": "AAPL",
+   "year": 2019,
+   "seed": 1,
+   "agent": 22.76,
+   "buy_and_hold": 88.74,
+   "same_exposure": 21.21,
+   "exposure": 0.239,
+   "trades": 119
+  },
+  {
+   "ticker": "AAPL",
+   "year": 2019,
+   "seed": 2,
+   "agent": 39.13,
+   "buy_and_hold": 88.74,
+   "same_exposure": 30.41,
+   "exposure": 0.343,
+   "trades": 147
+  },
+  {
+   "ticker": "AAPL",
+   "year": 2019,
+   "seed": 3,
+   "agent": 26.58,
+   "buy_and_hold": 88.74,
+   "same_exposure": 22.27,
+   "exposure": 0.251,
+   "trades": 125
+  },
+  {
+   "ticker": "AAPL",
+   "year": 2019,
+   "seed": 4,
+   "agent": 22.76,
+   "buy_and_hold": 88.74,
+   "same_exposure": 21.21,
+   "exposure": 0.239,
+   "trades": 119
+  },
+  {
+   "ticker": "AAPL",
+   "year": 2020,
+   "seed": 0,
+   "agent": 39.52,
+   "buy_and_hold": 78.24,
+   "same_exposure": 32.42,
+   "exposure": 0.414,
+   "trades": 152
+  },
+  {
+   "ticker": "AAPL",
+   "year": 2020,
+   "seed": 1,
+   "agent": 13.46,
+   "buy_and_hold": 78.24,
+   "same_exposure": 12.16,
+   "exposure": 0.155,
+   "trades": 56
+  },
+  {
+   "ticker": "AAPL",
+   "year": 2020,
+   "seed": 2,
+   "agent": 31.8,
+   "buy_and_hold": 78.24,
+   "same_exposure": 29.92,
+   "exposure": 0.382,
+   "trades": 162
+  },
+  {
+   "ticker": "AAPL",
+   "year": 2020,
+   "seed": 3,
+   "agent": 4.22,
+   "buy_and_hold": 78.24,
+   "same_exposure": 10.6,
+   "exposure": 0.135,
+   "trades": 56
+  },
+  {
+   "ticker": "AAPL",
+   "year": 2020,
+   "seed": 4,
+   "agent": 31.8,
+   "buy_and_hold": 78.24,
+   "same_exposure": 29.92,
+   "exposure": 0.382,
+   "trades": 162
+  },
+  {
+   "ticker": "AAPL",
+   "year": 2021,
+   "seed": 0,
+   "agent": 6.89,
+   "buy_and_hold": 38.06,
+   "same_exposure": 8.95,
+   "exposure": 0.235,
+   "trades": 110
+  },
+  {
+   "ticker": "AAPL",
+   "year": 2021,
+   "seed": 1,
+   "agent": 16.23,
+   "buy_and_hold": 38.06,
+   "same_exposure": 18.5,
+   "exposure": 0.486,
+   "trades": 112
+  },
+  {
+   "ticker": "AAPL",
+   "year": 2021,
+   "seed": 2,
+   "agent": 24.5,
+   "buy_and_hold": 38.06,
+   "same_exposure": 21.23,
+   "exposure": 0.558,
+   "trades": 130
+  },
+  {
+   "ticker": "AAPL",
+   "year": 2021,
+   "seed": 3,
+   "agent": 2.61,
+   "buy_and_hold": 38.06,
+   "same_exposure": 11.98,
+   "exposure": 0.315,
+   "trades": 142
+  },
+  {
+   "ticker": "AAPL",
+   "year": 2021,
+   "seed": 4,
+   "agent": 6.89,
+   "buy_and_hold": 38.06,
+   "same_exposure": 8.95,
+   "exposure": 0.235,
+   "trades": 110
+  },
+  {
+   "ticker": "AAPL",
+   "year": 2022,
+   "seed": 0,
+   "agent": 3.72,
+   "buy_and_hold": -28.2,
+   "same_exposure": -3.74,
+   "exposure": 0.133,
+   "trades": 68
+  },
+  {
+   "ticker": "AAPL",
+   "year": 2022,
+   "seed": 1,
+   "agent": -8.82,
+   "buy_and_hold": -28.2,
+   "same_exposure": -1.93,
+   "exposure": 0.068,
+   "trades": 30
+  },
+  {
+   "ticker": "AAPL",
+   "year": 2022,
+   "seed": 2,
+   "agent": -0.09,
+   "buy_and_hold": -28.2,
+   "same_exposure": -4.64,
+   "exposure": 0.165,
+   "trades": 84
+  },
+  {
+   "ticker": "AAPL",
+   "year": 2022,
+   "seed": 3,
+   "agent": -4.08,
+   "buy_and_hold": -28.2,
+   "same_exposure": -7.13,
+   "exposure": 0.253,
+   "trades": 118
+  },
+  {
+   "ticker": "AAPL",
+   "year": 2022,
+   "seed": 4,
+   "agent": -11.56,
+   "buy_and_hold": -28.2,
+   "same_exposure": -10.87,
+   "exposure": 0.386,
+   "trades": 170
+  },
+  {
+   "ticker": "AAPL",
+   "year": 2023,
+   "seed": 0,
+   "agent": 19.98,
+   "buy_and_hold": 54.8,
+   "same_exposure": 9.72,
+   "exposure": 0.177,
+   "trades": 54
+  },
+  {
+   "ticker": "AAPL",
+   "year": 2023,
+   "seed": 1,
+   "agent": 19.66,
+   "buy_and_hold": 54.8,
+   "same_exposure": 14.14,
+   "exposure": 0.258,
+   "trades": 122
+  },
+  {
+   "ticker": "AAPL",
+   "year": 2023,
+   "seed": 2,
+   "agent": 1.34,
+   "buy_and_hold": 54.8,
+   "same_exposure": 4.86,
+   "exposure": 0.089,
+   "trades": 44
+  },
+  {
+   "ticker": "AAPL",
+   "year": 2023,
+   "seed": 3,
+   "agent": 0.0,
+   "buy_and_hold": 54.8,
+   "same_exposure": 0.0,
+   "exposure": 0.0,
+   "trades": 0
+  },
+  {
+   "ticker": "AAPL",
+   "year": 2023,
+   "seed": 4,
+   "agent": 7.18,
+   "buy_and_hold": 54.8,
+   "same_exposure": 3.31,
+   "exposure": 0.06,
+   "trades": 24
+  },
+  {
+   "ticker": "AAPL",
+   "year": 2024,
+   "seed": 0,
+   "agent": -8.79,
+   "buy_and_hold": 35.56,
+   "same_exposure": 6.83,
+   "exposure": 0.192,
+   "trades": 96
+  },
+  {
+   "ticker": "AAPL",
+   "year": 2024,
+   "seed": 1,
+   "agent": -8.65,
+   "buy_and_hold": 35.56,
+   "same_exposure": 12.52,
+   "exposure": 0.352,
+   "trades": 146
+  },
+  {
+   "ticker": "AAPL",
+   "year": 2024,
+   "seed": 2,
+   "agent": 21.69,
+   "buy_and_hold": 35.56,
+   "same_exposure": 17.07,
+   "exposure": 0.48,
+   "trades": 38
+  },
+  {
+   "ticker": "AAPL",
+   "year": 2024,
+   "seed": 3,
+   "agent": 5.87,
+   "buy_and_hold": 35.56,
+   "same_exposure": 11.24,
+   "exposure": 0.316,
+   "trades": 157
+  },
+  {
+   "ticker": "AAPL",
+   "year": 2024,
+   "seed": 4,
+   "agent": 23.84,
+   "buy_and_hold": 35.56,
+   "same_exposure": 8.53,
+   "exposure": 0.24,
+   "trades": 24
+  },
+  {
+   "ticker": "AAPL",
+   "year": 2025,
+   "seed": 0,
+   "agent": 5.48,
+   "buy_and_hold": 11.99,
+   "same_exposure": 3.52,
+   "exposure": 0.293,
+   "trades": 132
+  },
+  {
+   "ticker": "AAPL",
+   "year": 2025,
+   "seed": 1,
+   "agent": -6.09,
+   "buy_and_hold": 11.99,
+   "same_exposure": 2.6,
+   "exposure": 0.217,
+   "trades": 84
+  },
+  {
+   "ticker": "AAPL",
+   "year": 2025,
+   "seed": 2,
+   "agent": 5.97,
+   "buy_and_hold": 11.99,
+   "same_exposure": 0.87,
+   "exposure": 0.072,
+   "trades": 30
+  },
+  {
+   "ticker": "AAPL",
+   "year": 2025,
+   "seed": 3,
+   "agent": -5.65,
+   "buy_and_hold": 11.99,
+   "same_exposure": 2.12,
+   "exposure": 0.177,
+   "trades": 70
+  },
+  {
+   "ticker": "AAPL",
+   "year": 2025,
+   "seed": 4,
+   "agent": 5.97,
+   "buy_and_hold": 11.99,
+   "same_exposure": 0.87,
+   "exposure": 0.072,
+   "trades": 30
+  },
+  {
+   "ticker": "MSFT",
+   "year": 2012,
+   "seed": 0,
+   "agent": 0.0,
+   "buy_and_hold": 2.6,
+   "same_exposure": 0.0,
+   "exposure": 0.0,
+   "trades": 0
+  },
+  {
+   "ticker": "MSFT",
+   "year": 2012,
+   "seed": 1,
+   "agent": 4.29,
+   "buy_and_hold": 2.6,
+   "same_exposure": 0.22,
+   "exposure": 0.085,
+   "trades": 38
+  },
+  {
+   "ticker": "MSFT",
+   "year": 2012,
+   "seed": 2,
+   "agent": 1.78,
+   "buy_and_hold": 2.6,
+   "same_exposure": 0.23,
+   "exposure": 0.089,
+   "trades": 36
+  },
+  {
+   "ticker": "MSFT",
+   "year": 2012,
+   "seed": 3,
+   "agent": 0.0,
+   "buy_and_hold": 2.6,
+   "same_exposure": 0.0,
+   "exposure": 0.0,
+   "trades": 0
+  },
+  {
+   "ticker": "MSFT",
+   "year": 2012,
+   "seed": 4,
+   "agent": 0.0,
+   "buy_and_hold": 2.6,
+   "same_exposure": 0.0,
+   "exposure": 0.0,
+   "trades": 0
+  },
+  {
+   "ticker": "MSFT",
+   "year": 2013,
+   "seed": 0,
+   "agent": -3.3,
+   "buy_and_hold": 39.54,
+   "same_exposure": 4.02,
+   "exposure": 0.102,
+   "trades": 48
+  },
+  {
+   "ticker": "MSFT",
+   "year": 2013,
+   "seed": 1,
+   "agent": -5.02,
+   "buy_and_hold": 39.54,
+   "same_exposure": 2.41,
+   "exposure": 0.061,
+   "trades": 30
+  },
+  {
+   "ticker": "MSFT",
+   "year": 2013,
+   "seed": 2,
+   "agent": -10.59,
+   "buy_and_hold": 39.54,
+   "same_exposure": 3.7,
+   "exposure": 0.093,
+   "trades": 48
+  },
+  {
+   "ticker": "MSFT",
+   "year": 2013,
+   "seed": 3,
+   "agent": 14.12,
+   "buy_and_hold": 39.54,
+   "same_exposure": 3.21,
+   "exposure": 0.081,
+   "trades": 40
+  },
+  {
+   "ticker": "MSFT",
+   "year": 2013,
+   "seed": 4,
+   "agent": -11.08,
+   "buy_and_hold": 39.54,
+   "same_exposure": 4.18,
+   "exposure": 0.106,
+   "trades": 54
+  },
+  {
+   "ticker": "MSFT",
+   "year": 2014,
+   "seed": 0,
+   "agent": 1.78,
+   "buy_and_hold": 28.42,
+   "same_exposure": 8.22,
+   "exposure": 0.289,
+   "trades": 104
+  },
+  {
+   "ticker": "MSFT",
+   "year": 2014,
+   "seed": 1,
+   "agent": -1.84,
+   "buy_and_hold": 28.42,
+   "same_exposure": 1.6,
+   "exposure": 0.056,
+   "trades": 26
+  },
+  {
+   "ticker": "MSFT",
+   "year": 2014,
+   "seed": 2,
+   "agent": 0.0,
+   "buy_and_hold": 28.42,
+   "same_exposure": 0.0,
+   "exposure": 0.0,
+   "trades": 0
+  },
+  {
+   "ticker": "MSFT",
+   "year": 2014,
+   "seed": 3,
+   "agent": -4.1,
+   "buy_and_hold": 28.42,
+   "same_exposure": 1.94,
+   "exposure": 0.068,
+   "trades": 33
+  },
+  {
+   "ticker": "MSFT",
+   "year": 2014,
+   "seed": 4,
+   "agent": 0.0,
+   "buy_and_hold": 28.42,
+   "same_exposure": 0.0,
+   "exposure": 0.0,
+   "trades": 0
+  },
+  {
+   "ticker": "MSFT",
+   "year": 2015,
+   "seed": 0,
+   "agent": 16.7,
+   "buy_and_hold": 21.88,
+   "same_exposure": 3.95,
+   "exposure": 0.181,
+   "trades": 66
+  },
+  {
+   "ticker": "MSFT",
+   "year": 2015,
+   "seed": 1,
+   "agent": 13.12,
+   "buy_and_hold": 21.88,
+   "same_exposure": 4.74,
+   "exposure": 0.217,
+   "trades": 74
+  },
+  {
+   "ticker": "MSFT",
+   "year": 2015,
+   "seed": 2,
+   "agent": 1.8,
+   "buy_and_hold": 21.88,
+   "same_exposure": 1.67,
+   "exposure": 0.076,
+   "trades": 22
+  },
+  {
+   "ticker": "MSFT",
+   "year": 2015,
+   "seed": 3,
+   "agent": 15.24,
+   "buy_and_hold": 21.88,
+   "same_exposure": 6.5,
+   "exposure": 0.297,
+   "trades": 102
+  },
+  {
+   "ticker": "MSFT",
+   "year": 2015,
+   "seed": 4,
+   "agent": 3.38,
+   "buy_and_hold": 21.88,
+   "same_exposure": 4.31,
+   "exposure": 0.197,
+   "trades": 20
+  },
+  {
+   "ticker": "MSFT",
+   "year": 2016,
+   "seed": 0,
+   "agent": 4.23,
+   "buy_and_hold": 16.51,
+   "same_exposure": 2.73,
+   "exposure": 0.165,
+   "trades": 64
+  },
+  {
+   "ticker": "MSFT",
+   "year": 2016,
+   "seed": 1,
+   "agent": -7.57,
+   "buy_and_hold": 16.51,
+   "same_exposure": 5.19,
+   "exposure": 0.315,
+   "trades": 71
+  },
+  {
+   "ticker": "MSFT",
+   "year": 2016,
+   "seed": 2,
+   "agent": 0.0,
+   "buy_and_hold": 16.51,
+   "same_exposure": 0.0,
+   "exposure": 0.0,
+   "trades": 0
+  },
+  {
+   "ticker": "MSFT",
+   "year": 2016,
+   "seed": 3,
+   "agent": -3.11,
+   "buy_and_hold": 16.51,
+   "same_exposure": 1.86,
+   "exposure": 0.113,
+   "trades": 29
+  },
+  {
+   "ticker": "MSFT",
+   "year": 2016,
+   "seed": 4,
+   "agent": 6.42,
+   "buy_and_hold": 16.51,
+   "same_exposure": 2.8,
+   "exposure": 0.169,
+   "trades": 74
+  },
+  {
+   "ticker": "MSFT",
+   "year": 2017,
+   "seed": 0,
+   "agent": 21.12,
+   "buy_and_hold": 39.74,
+   "same_exposure": 15.9,
+   "exposure": 0.4,
+   "trades": 59
+  },
+  {
+   "ticker": "MSFT",
+   "year": 2017,
+   "seed": 1,
+   "agent": 17.34,
+   "buy_and_hold": 39.74,
+   "same_exposure": 5.35,
+   "exposure": 0.135,
+   "trades": 20
+  },
+  {
+   "ticker": "MSFT",
+   "year": 2017,
+   "seed": 2,
+   "agent": 11.91,
+   "buy_and_hold": 39.74,
+   "same_exposure": 5.52,
+   "exposure": 0.139,
+   "trades": 24
+  },
+  {
+   "ticker": "MSFT",
+   "year": 2017,
+   "seed": 3,
+   "agent": 9.64,
+   "buy_and_hold": 39.74,
+   "same_exposure": 2.43,
+   "exposure": 0.061,
+   "trades": 24
+  },
+  {
+   "ticker": "MSFT",
+   "year": 2017,
+   "seed": 4,
+   "agent": 15.05,
+   "buy_and_hold": 39.74,
+   "same_exposure": 4.38,
+   "exposure": 0.11,
+   "trades": 24
+  },
+  {
+   "ticker": "MSFT",
+   "year": 2018,
+   "seed": 0,
+   "agent": 32.51,
+   "buy_and_hold": 20.22,
+   "same_exposure": 4.79,
+   "exposure": 0.237,
+   "trades": 94
+  },
+  {
+   "ticker": "MSFT",
+   "year": 2018,
+   "seed": 1,
+   "agent": 33.87,
+   "buy_and_hold": 20.22,
+   "same_exposure": 10.56,
+   "exposure": 0.522,
+   "trades": 147
+  },
+  {
+   "ticker": "MSFT",
+   "year": 2018,
+   "seed": 2,
+   "agent": 27.64,
+   "buy_and_hold": 20.22,
+   "same_exposure": 9.5,
+   "exposure": 0.47,
+   "trades": 103
+  },
+  {
+   "ticker": "MSFT",
+   "year": 2018,
+   "seed": 3,
+   "agent": 31.76,
+   "buy_and_hold": 20.22,
+   "same_exposure": 6.9,
+   "exposure": 0.341,
+   "trades": 53
+  },
+  {
+   "ticker": "MSFT",
+   "year": 2018,
+   "seed": 4,
+   "agent": 17.95,
+   "buy_and_hold": 20.22,
+   "same_exposure": 11.29,
+   "exposure": 0.558,
+   "trades": 141
+  },
+  {
+   "ticker": "MSFT",
+   "year": 2019,
+   "seed": 0,
+   "agent": 20.85,
+   "buy_and_hold": 58.26,
+   "same_exposure": 9.59,
+   "exposure": 0.165,
+   "trades": 71
+  },
+  {
+   "ticker": "MSFT",
+   "year": 2019,
+   "seed": 1,
+   "agent": 36.64,
+   "buy_and_hold": 58.26,
+   "same_exposure": 9.36,
+   "exposure": 0.161,
+   "trades": 67
+  },
+  {
+   "ticker": "MSFT",
+   "year": 2019,
+   "seed": 2,
+   "agent": 41.7,
+   "buy_and_hold": 58.26,
+   "same_exposure": 14.51,
+   "exposure": 0.249,
+   "trades": 67
+  },
+  {
+   "ticker": "MSFT",
+   "year": 2019,
+   "seed": 3,
+   "agent": 34.57,
+   "buy_and_hold": 58.26,
+   "same_exposure": 14.97,
+   "exposure": 0.257,
+   "trades": 67
+  },
+  {
+   "ticker": "MSFT",
+   "year": 2019,
+   "seed": 4,
+   "agent": 38.89,
+   "buy_and_hold": 58.26,
+   "same_exposure": 24.1,
+   "exposure": 0.414,
+   "trades": 147
+  },
+  {
+   "ticker": "MSFT",
+   "year": 2020,
+   "seed": 0,
+   "agent": 12.73,
+   "buy_and_hold": 39.94,
+   "same_exposure": 4.93,
+   "exposure": 0.124,
+   "trades": 54
+  },
+  {
+   "ticker": "MSFT",
+   "year": 2020,
+   "seed": 1,
+   "agent": 31.38,
+   "buy_and_hold": 39.94,
+   "same_exposure": 14.96,
+   "exposure": 0.375,
+   "trades": 98
+  },
+  {
+   "ticker": "MSFT",
+   "year": 2020,
+   "seed": 2,
+   "agent": 22.99,
+   "buy_and_hold": 39.94,
+   "same_exposure": 17.66,
+   "exposure": 0.442,
+   "trades": 88
+  },
+  {
+   "ticker": "MSFT",
+   "year": 2020,
+   "seed": 3,
+   "agent": 22.96,
+   "buy_and_hold": 39.94,
+   "same_exposure": 18.14,
+   "exposure": 0.454,
+   "trades": 124
+  },
+  {
+   "ticker": "MSFT",
+   "year": 2020,
+   "seed": 4,
+   "agent": 10.3,
+   "buy_and_hold": 39.94,
+   "same_exposure": 6.05,
+   "exposure": 0.151,
+   "trades": 50
+  },
+  {
+   "ticker": "MSFT",
+   "year": 2021,
+   "seed": 0,
+   "agent": 47.5,
+   "buy_and_hold": 55.79,
+   "same_exposure": 29.68,
+   "exposure": 0.532,
+   "trades": 165
+  },
+  {
+   "ticker": "MSFT",
+   "year": 2021,
+   "seed": 1,
+   "agent": 21.86,
+   "buy_and_hold": 55.79,
+   "same_exposure": 14.73,
+   "exposure": 0.264,
+   "trades": 68
+  },
+  {
+   "ticker": "MSFT",
+   "year": 2021,
+   "seed": 2,
+   "agent": 2.97,
+   "buy_and_hold": 55.79,
+   "same_exposure": 0.45,
+   "exposure": 0.008,
+   "trades": 4
+  },
+  {
+   "ticker": "MSFT",
+   "year": 2021,
+   "seed": 3,
+   "agent": 23.45,
+   "buy_and_hold": 55.79,
+   "same_exposure": 8.48,
+   "exposure": 0.152,
+   "trades": 32
+  },
+  {
+   "ticker": "MSFT",
+   "year": 2021,
+   "seed": 4,
+   "agent": 17.39,
+   "buy_and_hold": 55.79,
+   "same_exposure": 12.5,
+   "exposure": 0.224,
+   "trades": 82
+  },
+  {
+   "ticker": "MSFT",
+   "year": 2022,
+   "seed": 0,
+   "agent": 4.16,
+   "buy_and_hold": -27.69,
+   "same_exposure": -13.29,
+   "exposure": 0.48,
+   "trades": 88
+  },
+  {
+   "ticker": "MSFT",
+   "year": 2022,
+   "seed": 1,
+   "agent": -0.64,
+   "buy_and_hold": -27.69,
+   "same_exposure": -14.84,
+   "exposure": 0.536,
+   "trades": 104
+  },
+  {
+   "ticker": "MSFT",
+   "year": 2022,
+   "seed": 2,
+   "agent": 3.13,
+   "buy_and_hold": -27.69,
+   "same_exposure": -7.42,
+   "exposure": 0.268,
+   "trades": 124
+  },
+  {
+   "ticker": "MSFT",
+   "year": 2022,
+   "seed": 3,
+   "agent": 10.82,
+   "buy_and_hold": -27.69,
+   "same_exposure": -6.76,
+   "exposure": 0.244,
+   "trades": 122
+  },
+  {
+   "ticker": "MSFT",
+   "year": 2022,
+   "seed": 4,
+   "agent": -13.24,
+   "buy_and_hold": -27.69,
+   "same_exposure": -17.5,
+   "exposure": 0.632,
+   "trades": 126
+  },
+  {
+   "ticker": "MSFT",
+   "year": 2023,
+   "seed": 0,
+   "agent": 23.45,
+   "buy_and_hold": 58.35,
+   "same_exposure": 16.64,
+   "exposure": 0.285,
+   "trades": 101
+  },
+  {
+   "ticker": "MSFT",
+   "year": 2023,
+   "seed": 1,
+   "agent": 2.38,
+   "buy_and_hold": 58.35,
+   "same_exposure": 8.44,
+   "exposure": 0.145,
+   "trades": 54
+  },
+  {
+   "ticker": "MSFT",
+   "year": 2023,
+   "seed": 2,
+   "agent": 2.09,
+   "buy_and_hold": 58.35,
+   "same_exposure": 5.16,
+   "exposure": 0.088,
+   "trades": 34
+  },
+  {
+   "ticker": "MSFT",
+   "year": 2023,
+   "seed": 3,
+   "agent": -5.15,
+   "buy_and_hold": 58.35,
+   "same_exposure": 2.81,
+   "exposure": 0.048,
+   "trades": 20
+  },
+  {
+   "ticker": "MSFT",
+   "year": 2023,
+   "seed": 4,
+   "agent": -0.98,
+   "buy_and_hold": 58.35,
+   "same_exposure": 1.87,
+   "exposure": 0.032,
+   "trades": 10
+  },
+  {
+   "ticker": "MSFT",
+   "year": 2024,
+   "seed": 0,
+   "agent": 0.18,
+   "buy_and_hold": 14.5,
+   "same_exposure": 1.96,
+   "exposure": 0.135,
+   "trades": 61
+  },
+  {
+   "ticker": "MSFT",
+   "year": 2024,
+   "seed": 1,
+   "agent": -0.28,
+   "buy_and_hold": 14.5,
+   "same_exposure": 1.04,
+   "exposure": 0.072,
+   "trades": 32
+  },
+  {
+   "ticker": "MSFT",
+   "year": 2024,
+   "seed": 2,
+   "agent": 4.6,
+   "buy_and_hold": 14.5,
+   "same_exposure": 0.35,
+   "exposure": 0.024,
+   "trades": 6
+  },
+  {
+   "ticker": "MSFT",
+   "year": 2024,
+   "seed": 3,
+   "agent": -5.42,
+   "buy_and_hold": 14.5,
+   "same_exposure": 1.5,
+   "exposure": 0.104,
+   "trades": 32
+  },
+  {
+   "ticker": "MSFT",
+   "year": 2024,
+   "seed": 4,
+   "agent": 3.7,
+   "buy_and_hold": 14.5,
+   "same_exposure": 2.48,
+   "exposure": 0.171,
+   "trades": 64
+  },
+  {
+   "ticker": "MSFT",
+   "year": 2025,
+   "seed": 0,
+   "agent": 8.17,
+   "buy_and_hold": 16.39,
+   "same_exposure": 6.19,
+   "exposure": 0.378,
+   "trades": 38
+  },
+  {
+   "ticker": "MSFT",
+   "year": 2025,
+   "seed": 1,
+   "agent": -2.57,
+   "buy_and_hold": 16.39,
+   "same_exposure": 0.46,
+   "exposure": 0.028,
+   "trades": 10
+  },
+  {
+   "ticker": "MSFT",
+   "year": 2025,
+   "seed": 2,
+   "agent": 6.51,
+   "buy_and_hold": 16.39,
+   "same_exposure": 6.52,
+   "exposure": 0.398,
+   "trades": 42
+  },
+  {
+   "ticker": "MSFT",
+   "year": 2025,
+   "seed": 3,
+   "agent": -1.77,
+   "buy_and_hold": 16.39,
+   "same_exposure": 0.59,
+   "exposure": 0.036,
+   "trades": 8
+  },
+  {
+   "ticker": "MSFT",
+   "year": 2025,
+   "seed": 4,
+   "agent": -5.54,
+   "buy_and_hold": 16.39,
+   "same_exposure": 1.18,
+   "exposure": 0.072,
+   "trades": 16
+  },
+  {
+   "ticker": "JPM",
+   "year": 2012,
+   "seed": 0,
+   "agent": 0.0,
+   "buy_and_hold": 29.45,
+   "same_exposure": 0.0,
+   "exposure": 0.0,
+   "trades": 0
+  },
+  {
+   "ticker": "JPM",
+   "year": 2012,
+   "seed": 1,
+   "agent": 14.36,
+   "buy_and_hold": 29.45,
+   "same_exposure": 6.08,
+   "exposure": 0.206,
+   "trades": 29
+  },
+  {
+   "ticker": "JPM",
+   "year": 2012,
+   "seed": 2,
+   "agent": -3.41,
+   "buy_and_hold": 29.45,
+   "same_exposure": 4.17,
+   "exposure": 0.142,
+   "trades": 50
+  },
+  {
+   "ticker": "JPM",
+   "year": 2012,
+   "seed": 3,
+   "agent": 17.07,
+   "buy_and_hold": 29.45,
+   "same_exposure": 1.91,
+   "exposure": 0.065,
+   "trades": 20
+  },
+  {
+   "ticker": "JPM",
+   "year": 2012,
+   "seed": 4,
+   "agent": 0.0,
+   "buy_and_hold": 29.45,
+   "same_exposure": 0.0,
+   "exposure": 0.0,
+   "trades": 0
+  },
+  {
+   "ticker": "JPM",
+   "year": 2013,
+   "seed": 0,
+   "agent": -6.04,
+   "buy_and_hold": 33.7,
+   "same_exposure": 4.04,
+   "exposure": 0.12,
+   "trades": 42
+  },
+  {
+   "ticker": "JPM",
+   "year": 2013,
+   "seed": 1,
+   "agent": 2.03,
+   "buy_and_hold": 33.7,
+   "same_exposure": 5.93,
+   "exposure": 0.176,
+   "trades": 88
+  },
+  {
+   "ticker": "JPM",
+   "year": 2013,
+   "seed": 2,
+   "agent": 0.0,
+   "buy_and_hold": 33.7,
+   "same_exposure": 0.0,
+   "exposure": 0.0,
+   "trades": 0
+  },
+  {
+   "ticker": "JPM",
+   "year": 2013,
+   "seed": 3,
+   "agent": 0.0,
+   "buy_and_hold": 33.7,
+   "same_exposure": 0.0,
+   "exposure": 0.0,
+   "trades": 0
+  },
+  {
+   "ticker": "JPM",
+   "year": 2013,
+   "seed": 4,
+   "agent": 2.55,
+   "buy_and_hold": 33.7,
+   "same_exposure": 3.91,
+   "exposure": 0.116,
+   "trades": 50
+  },
+  {
+   "ticker": "JPM",
+   "year": 2014,
+   "seed": 0,
+   "agent": 2.77,
+   "buy_and_hold": 9.68,
+   "same_exposure": 0.39,
+   "exposure": 0.04,
+   "trades": 20
+  },
+  {
+   "ticker": "JPM",
+   "year": 2014,
+   "seed": 1,
+   "agent": 18.02,
+   "buy_and_hold": 9.68,
+   "same_exposure": 1.29,
+   "exposure": 0.133,
+   "trades": 42
+  },
+  {
+   "ticker": "JPM",
+   "year": 2014,
+   "seed": 2,
+   "agent": -3.26,
+   "buy_and_hold": 9.68,
+   "same_exposure": 0.2,
+   "exposure": 0.02,
+   "trades": 8
+  },
+  {
+   "ticker": "JPM",
+   "year": 2014,
+   "seed": 3,
+   "agent": -5.44,
+   "buy_and_hold": 9.68,
+   "same_exposure": 1.44,
+   "exposure": 0.149,
+   "trades": 76
+  },
+  {
+   "ticker": "JPM",
+   "year": 2014,
+   "seed": 4,
+   "agent": -5.44,
+   "buy_and_hold": 9.68,
+   "same_exposure": 1.44,
+   "exposure": 0.149,
+   "trades": 76
+  },
+  {
+   "ticker": "JPM",
+   "year": 2015,
+   "seed": 0,
+   "agent": 7.08,
+   "buy_and_hold": 7.83,
+   "same_exposure": 1.38,
+   "exposure": 0.177,
+   "trades": 54
+  },
+  {
+   "ticker": "JPM",
+   "year": 2015,
+   "seed": 1,
+   "agent": -0.93,
+   "buy_and_hold": 7.83,
+   "same_exposure": 0.63,
+   "exposure": 0.08,
+   "trades": 28
+  },
+  {
+   "ticker": "JPM",
+   "year": 2015,
+   "seed": 2,
+   "agent": 0.0,
+   "buy_and_hold": 7.83,
+   "same_exposure": 0.0,
+   "exposure": 0.0,
+   "trades": 0
+  },
+  {
+   "ticker": "JPM",
+   "year": 2015,
+   "seed": 3,
+   "agent": 7.47,
+   "buy_and_hold": 7.83,
+   "same_exposure": 2.3,
+   "exposure": 0.293,
+   "trades": 111
+  },
+  {
+   "ticker": "JPM",
+   "year": 2015,
+   "seed": 4,
+   "agent": -3.44,
+   "buy_and_hold": 7.83,
+   "same_exposure": 1.95,
+   "exposure": 0.249,
+   "trades": 97
+  },
+  {
+   "ticker": "JPM",
+   "year": 2016,
+   "seed": 0,
+   "agent": 5.91,
+   "buy_and_hold": 38.7,
+   "same_exposure": 3.57,
+   "exposure": 0.092,
+   "trades": 36
+  },
+  {
+   "ticker": "JPM",
+   "year": 2016,
+   "seed": 1,
+   "agent": 3.0,
+   "buy_and_hold": 38.7,
+   "same_exposure": 2.49,
+   "exposure": 0.064,
+   "trades": 32
+  },
+  {
+   "ticker": "JPM",
+   "year": 2016,
+   "seed": 2,
+   "agent": 13.55,
+   "buy_and_hold": 38.7,
+   "same_exposure": 6.37,
+   "exposure": 0.165,
+   "trades": 66
+  },
+  {
+   "ticker": "JPM",
+   "year": 2016,
+   "seed": 3,
+   "agent": 3.0,
+   "buy_and_hold": 38.7,
+   "same_exposure": 2.49,
+   "exposure": 0.064,
+   "trades": 32
+  },
+  {
+   "ticker": "JPM",
+   "year": 2016,
+   "seed": 4,
+   "agent": 7.38,
+   "buy_and_hold": 38.7,
+   "same_exposure": 2.95,
+   "exposure": 0.076,
+   "trades": 28
+  },
+  {
+   "ticker": "JPM",
+   "year": 2017,
+   "seed": 0,
+   "agent": -2.56,
+   "buy_and_hold": 25.39,
+   "same_exposure": 5.1,
+   "exposure": 0.201,
+   "trades": 98
+  },
+  {
+   "ticker": "JPM",
+   "year": 2017,
+   "seed": 1,
+   "agent": -7.1,
+   "buy_and_hold": 25.39,
+   "same_exposure": 5.91,
+   "exposure": 0.233,
+   "trades": 102
+  },
+  {
+   "ticker": "JPM",
+   "year": 2017,
+   "seed": 2,
+   "agent": -9.86,
+   "buy_and_hold": 25.39,
+   "same_exposure": 5.91,
+   "exposure": 0.233,
+   "trades": 98
+  },
+  {
+   "ticker": "JPM",
+   "year": 2017,
+   "seed": 3,
+   "agent": 0.52,
+   "buy_and_hold": 25.39,
+   "same_exposure": 7.75,
+   "exposure": 0.305,
+   "trades": 86
+  },
+  {
+   "ticker": "JPM",
+   "year": 2017,
+   "seed": 4,
+   "agent": 6.2,
+   "buy_and_hold": 25.39,
+   "same_exposure": 3.67,
+   "exposure": 0.145,
+   "trades": 64
+  },
+  {
+   "ticker": "JPM",
+   "year": 2018,
+   "seed": 0,
+   "agent": 8.3,
+   "buy_and_hold": -7.5,
+   "same_exposure": -2.31,
+   "exposure": 0.308,
+   "trades": 137
+  },
+  {
+   "ticker": "JPM",
+   "year": 2018,
+   "seed": 1,
+   "agent": -12.0,
+   "buy_and_hold": -7.5,
+   "same_exposure": -2.85,
+   "exposure": 0.381,
+   "trades": 84
+  },
+  {
+   "ticker": "JPM",
+   "year": 2018,
+   "seed": 2,
+   "agent": 0.8,
+   "buy_and_hold": -7.5,
+   "same_exposure": -2.28,
+   "exposure": 0.304,
+   "trades": 116
+  },
+  {
+   "ticker": "JPM",
+   "year": 2018,
+   "seed": 3,
+   "agent": 0.0,
+   "buy_and_hold": -7.5,
+   "same_exposure": -0.0,
+   "exposure": 0.0,
+   "trades": 0
+  },
+  {
+   "ticker": "JPM",
+   "year": 2018,
+   "seed": 4,
+   "agent": 2.22,
+   "buy_and_hold": -7.5,
+   "same_exposure": -2.09,
+   "exposure": 0.279,
+   "trades": 30
+  },
+  {
+   "ticker": "JPM",
+   "year": 2019,
+   "seed": 0,
+   "agent": -5.74,
+   "buy_and_hold": 44.75,
+   "same_exposure": 5.53,
+   "exposure": 0.124,
+   "trades": 32
+  },
+  {
+   "ticker": "JPM",
+   "year": 2019,
+   "seed": 1,
+   "agent": 3.48,
+   "buy_and_hold": 44.75,
+   "same_exposure": 1.78,
+   "exposure": 0.04,
+   "trades": 20
+  },
+  {
+   "ticker": "JPM",
+   "year": 2019,
+   "seed": 2,
+   "agent": 3.88,
+   "buy_and_hold": 44.75,
+   "same_exposure": 1.96,
+   "exposure": 0.044,
+   "trades": 22
+  },
+  {
+   "ticker": "JPM",
+   "year": 2019,
+   "seed": 3,
+   "agent": -0.61,
+   "buy_and_hold": 44.75,
+   "same_exposure": 0.18,
+   "exposure": 0.004,
+   "trades": 2
+  },
+  {
+   "ticker": "JPM",
+   "year": 2019,
+   "seed": 4,
+   "agent": 4.58,
+   "buy_and_hold": 44.75,
+   "same_exposure": 2.85,
+   "exposure": 0.064,
+   "trades": 14
+  },
+  {
+   "ticker": "JPM",
+   "year": 2020,
+   "seed": 0,
+   "agent": -17.7,
+   "buy_and_hold": -6.67,
+   "same_exposure": -1.25,
+   "exposure": 0.188,
+   "trades": 61
+  },
+  {
+   "ticker": "JPM",
+   "year": 2020,
+   "seed": 1,
+   "agent": 0.11,
+   "buy_and_hold": -6.67,
+   "same_exposure": -1.25,
+   "exposure": 0.188,
+   "trades": 94
+  },
+  {
+   "ticker": "JPM",
+   "year": 2020,
+   "seed": 2,
+   "agent": 10.23,
+   "buy_and_hold": -6.67,
+   "same_exposure": -0.64,
+   "exposure": 0.096,
+   "trades": 48
+  },
+  {
+   "ticker": "JPM",
+   "year": 2020,
+   "seed": 3,
+   "agent": 4.81,
+   "buy_and_hold": -6.67,
+   "same_exposure": -0.93,
+   "exposure": 0.14,
+   "trades": 56
+  },
+  {
+   "ticker": "JPM",
+   "year": 2020,
+   "seed": 4,
+   "agent": 22.12,
+   "buy_and_hold": -6.67,
+   "same_exposure": -1.23,
+   "exposure": 0.184,
+   "trades": 52
+  },
+  {
+   "ticker": "JPM",
+   "year": 2021,
+   "seed": 0,
+   "agent": -0.39,
+   "buy_and_hold": 28.96,
+   "same_exposure": 0.58,
+   "exposure": 0.02,
+   "trades": 10
+  },
+  {
+   "ticker": "JPM",
+   "year": 2021,
+   "seed": 1,
+   "agent": -0.39,
+   "buy_and_hold": 28.96,
+   "same_exposure": 0.58,
+   "exposure": 0.02,
+   "trades": 10
+  },
+  {
+   "ticker": "JPM",
+   "year": 2021,
+   "seed": 2,
+   "agent": 0.2,
+   "buy_and_hold": 28.96,
+   "same_exposure": 4.96,
+   "exposure": 0.171,
+   "trades": 75
+  },
+  {
+   "ticker": "JPM",
+   "year": 2021,
+   "seed": 3,
+   "agent": -0.39,
+   "buy_and_hold": 28.96,
+   "same_exposure": 0.58,
+   "exposure": 0.02,
+   "trades": 10
+  },
+  {
+   "ticker": "JPM",
+   "year": 2021,
+   "seed": 4,
+   "agent": -0.39,
+   "buy_and_hold": 28.96,
+   "same_exposure": 0.58,
+   "exposure": 0.02,
+   "trades": 10
+  },
+  {
+   "ticker": "JPM",
+   "year": 2022,
+   "seed": 0,
+   "agent": 3.36,
+   "buy_and_hold": -14.45,
+   "same_exposure": -1.91,
+   "exposure": 0.132,
+   "trades": 44
+  },
+  {
+   "ticker": "JPM",
+   "year": 2022,
+   "seed": 1,
+   "agent": -4.95,
+   "buy_and_hold": -14.45,
+   "same_exposure": -1.68,
+   "exposure": 0.116,
+   "trades": 52
+  },
+  {
+   "ticker": "JPM",
+   "year": 2022,
+   "seed": 2,
+   "agent": 0.0,
+   "buy_and_hold": -14.45,
+   "same_exposure": -0.0,
+   "exposure": 0.0,
+   "trades": 0
+  },
+  {
+   "ticker": "JPM",
+   "year": 2022,
+   "seed": 3,
+   "agent": 6.36,
+   "buy_and_hold": -14.45,
+   "same_exposure": -3.47,
+   "exposure": 0.24,
+   "trades": 110
+  },
+  {
+   "ticker": "JPM",
+   "year": 2022,
+   "seed": 4,
+   "agent": -3.11,
+   "buy_and_hold": -14.45,
+   "same_exposure": -0.69,
+   "exposure": 0.048,
+   "trades": 24
+  },
+  {
+   "ticker": "JPM",
+   "year": 2023,
+   "seed": 0,
+   "agent": 0.0,
+   "buy_and_hold": 29.64,
+   "same_exposure": 0.0,
+   "exposure": 0.0,
+   "trades": 0
+  },
+  {
+   "ticker": "JPM",
+   "year": 2023,
+   "seed": 1,
+   "agent": -5.53,
+   "buy_and_hold": 29.64,
+   "same_exposure": 2.14,
+   "exposure": 0.072,
+   "trades": 36
+  },
+  {
+   "ticker": "JPM",
+   "year": 2023,
+   "seed": 2,
+   "agent": 8.66,
+   "buy_and_hold": 29.64,
+   "same_exposure": 5.48,
+   "exposure": 0.185,
+   "trades": 87
+  },
+  {
+   "ticker": "JPM",
+   "year": 2023,
+   "seed": 3,
+   "agent": -16.27,
+   "buy_and_hold": 29.64,
+   "same_exposure": 10.24,
+   "exposure": 0.345,
+   "trades": 171
+  },
+  {
+   "ticker": "JPM",
+   "year": 2023,
+   "seed": 4,
+   "agent": 3.64,
+   "buy_and_hold": 29.64,
+   "same_exposure": 6.67,
+   "exposure": 0.225,
+   "trades": 64
+  },
+  {
+   "ticker": "JPM",
+   "year": 2024,
+   "seed": 0,
+   "agent": 18.84,
+   "buy_and_hold": 42.63,
+   "same_exposure": 18.34,
+   "exposure": 0.43,
+   "trades": 98
+  },
+  {
+   "ticker": "JPM",
+   "year": 2024,
+   "seed": 1,
+   "agent": 3.49,
+   "buy_and_hold": 42.63,
+   "same_exposure": 8.49,
+   "exposure": 0.199,
+   "trades": 98
+  },
+  {
+   "ticker": "JPM",
+   "year": 2024,
+   "seed": 2,
+   "agent": 20.07,
+   "buy_and_hold": 42.63,
+   "same_exposure": 10.19,
+   "exposure": 0.239,
+   "trades": 114
+  },
+  {
+   "ticker": "JPM",
+   "year": 2024,
+   "seed": 3,
+   "agent": 19.27,
+   "buy_and_hold": 42.63,
+   "same_exposure": 16.47,
+   "exposure": 0.386,
+   "trades": 179
+  },
+  {
+   "ticker": "JPM",
+   "year": 2024,
+   "seed": 4,
+   "agent": 0.0,
+   "buy_and_hold": 42.63,
+   "same_exposure": 0.0,
+   "exposure": 0.0,
+   "trades": 0
+  },
+  {
+   "ticker": "JPM",
+   "year": 2025,
+   "seed": 0,
+   "agent": -4.06,
+   "buy_and_hold": 37.1,
+   "same_exposure": 4.04,
+   "exposure": 0.109,
+   "trades": 44
+  },
+  {
+   "ticker": "JPM",
+   "year": 2025,
+   "seed": 1,
+   "agent": 16.01,
+   "buy_and_hold": 37.1,
+   "same_exposure": 10.92,
+   "exposure": 0.294,
+   "trades": 114
+  },
+  {
+   "ticker": "JPM",
+   "year": 2025,
+   "seed": 2,
+   "agent": 15.3,
+   "buy_and_hold": 37.1,
+   "same_exposure": 3.59,
+   "exposure": 0.097,
+   "trades": 30
+  },
+  {
+   "ticker": "JPM",
+   "year": 2025,
+   "seed": 3,
+   "agent": 13.06,
+   "buy_and_hold": 37.1,
+   "same_exposure": 16.76,
+   "exposure": 0.452,
+   "trades": 122
+  },
+  {
+   "ticker": "JPM",
+   "year": 2025,
+   "seed": 4,
+   "agent": 7.55,
+   "buy_and_hold": 37.1,
+   "same_exposure": 6.28,
+   "exposure": 0.169,
+   "trades": 24
+  },
+  {
+   "ticker": "XOM",
+   "year": 2012,
+   "seed": 0,
+   "agent": 1.46,
+   "buy_and_hold": 3.19,
+   "same_exposure": 0.43,
+   "exposure": 0.134,
+   "trades": 23
+  },
+  {
+   "ticker": "XOM",
+   "year": 2012,
+   "seed": 1,
+   "agent": -3.63,
+   "buy_and_hold": 3.19,
+   "same_exposure": 0.65,
+   "exposure": 0.202,
+   "trades": 36
+  },
+  {
+   "ticker": "XOM",
+   "year": 2012,
+   "seed": 2,
+   "agent": -2.5,
+   "buy_and_hold": 3.19,
+   "same_exposure": 0.96,
+   "exposure": 0.3,
+   "trades": 118
+  },
+  {
+   "ticker": "XOM",
+   "year": 2012,
+   "seed": 3,
+   "agent": -1.8,
+   "buy_and_hold": 3.19,
+   "same_exposure": 0.56,
+   "exposure": 0.174,
+   "trades": 78
+  },
+  {
+   "ticker": "XOM",
+   "year": 2012,
+   "seed": 4,
+   "agent": -0.51,
+   "buy_and_hold": 3.19,
+   "same_exposure": 0.26,
+   "exposure": 0.081,
+   "trades": 39
+  },
+  {
+   "ticker": "XOM",
+   "year": 2013,
+   "seed": 0,
+   "agent": 5.59,
+   "buy_and_hold": 17.19,
+   "same_exposure": 1.86,
+   "exposure": 0.108,
+   "trades": 38
+  },
+  {
+   "ticker": "XOM",
+   "year": 2013,
+   "seed": 1,
+   "agent": 10.33,
+   "buy_and_hold": 17.19,
+   "same_exposure": 2.75,
+   "exposure": 0.16,
+   "trades": 80
+  },
+  {
+   "ticker": "XOM",
+   "year": 2013,
+   "seed": 2,
+   "agent": 0.91,
+   "buy_and_hold": 17.19,
+   "same_exposure": 1.17,
+   "exposure": 0.068,
+   "trades": 30
+  },
+  {
+   "ticker": "XOM",
+   "year": 2013,
+   "seed": 3,
+   "agent": 8.94,
+   "buy_and_hold": 17.19,
+   "same_exposure": 4.88,
+   "exposure": 0.284,
+   "trades": 133
+  },
+  {
+   "ticker": "XOM",
+   "year": 2013,
+   "seed": 4,
+   "agent": 5.01,
+   "buy_and_hold": 17.19,
+   "same_exposure": 1.1,
+   "exposure": 0.064,
+   "trades": 32
+  },
+  {
+   "ticker": "XOM",
+   "year": 2014,
+   "seed": 0,
+   "agent": -0.02,
+   "buy_and_hold": -4.69,
+   "same_exposure": -1.31,
+   "exposure": 0.28,
+   "trades": 126
+  },
+  {
+   "ticker": "XOM",
+   "year": 2014,
+   "seed": 1,
+   "agent": 1.84,
+   "buy_and_hold": -4.69,
+   "same_exposure": -0.36,
+   "exposure": 0.076,
+   "trades": 36
+  },
+  {
+   "ticker": "XOM",
+   "year": 2014,
+   "seed": 2,
+   "agent": -5.89,
+   "buy_and_hold": -4.69,
+   "same_exposure": -0.47,
+   "exposure": 0.1,
+   "trades": 50
+  },
+  {
+   "ticker": "XOM",
+   "year": 2014,
+   "seed": 3,
+   "agent": -3.1,
+   "buy_and_hold": -4.69,
+   "same_exposure": -1.07,
+   "exposure": 0.228,
+   "trades": 114
+  },
+  {
+   "ticker": "XOM",
+   "year": 2014,
+   "seed": 4,
+   "agent": -4.6,
+   "buy_and_hold": -4.69,
+   "same_exposure": -1.8,
+   "exposure": 0.384,
+   "trades": 78
+  },
+  {
+   "ticker": "XOM",
+   "year": 2015,
+   "seed": 0,
+   "agent": 6.35,
+   "buy_and_hold": -13.15,
+   "same_exposure": -1.27,
+   "exposure": 0.096,
+   "trades": 34
+  },
+  {
+   "ticker": "XOM",
+   "year": 2015,
+   "seed": 1,
+   "agent": 0.45,
+   "buy_and_hold": -13.15,
+   "same_exposure": -0.05,
+   "exposure": 0.004,
+   "trades": 2
+  },
+  {
+   "ticker": "XOM",
+   "year": 2015,
+   "seed": 2,
+   "agent": 0.0,
+   "buy_and_hold": -13.15,
+   "same_exposure": -0.0,
+   "exposure": 0.0,
+   "trades": 0
+  },
+  {
+   "ticker": "XOM",
+   "year": 2015,
+   "seed": 3,
+   "agent": -3.94,
+   "buy_and_hold": -13.15,
+   "same_exposure": -2.27,
+   "exposure": 0.173,
+   "trades": 80
+  },
+  {
+   "ticker": "XOM",
+   "year": 2015,
+   "seed": 4,
+   "agent": -10.29,
+   "buy_and_hold": -13.15,
+   "same_exposure": -1.27,
+   "exposure": 0.096,
+   "trades": 48
+  },
+  {
+   "ticker": "XOM",
+   "year": 2016,
+   "seed": 0,
+   "agent": 12.26,
+   "buy_and_hold": 20.64,
+   "same_exposure": 3.47,
+   "exposure": 0.168,
+   "trades": 84
+  },
+  {
+   "ticker": "XOM",
+   "year": 2016,
+   "seed": 1,
+   "agent": 0.71,
+   "buy_and_hold": 20.64,
+   "same_exposure": 0.33,
+   "exposure": 0.016,
+   "trades": 8
+  },
+  {
+   "ticker": "XOM",
+   "year": 2016,
+   "seed": 2,
+   "agent": 0.0,
+   "buy_and_hold": 20.64,
+   "same_exposure": 0.0,
+   "exposure": 0.0,
+   "trades": 0
+  },
+  {
+   "ticker": "XOM",
+   "year": 2016,
+   "seed": 3,
+   "agent": 0.71,
+   "buy_and_hold": 20.64,
+   "same_exposure": 0.33,
+   "exposure": 0.016,
+   "trades": 8
+  },
+  {
+   "ticker": "XOM",
+   "year": 2016,
+   "seed": 4,
+   "agent": 0.71,
+   "buy_and_hold": 20.64,
+   "same_exposure": 0.33,
+   "exposure": 0.016,
+   "trades": 8
+  },
+  {
+   "ticker": "XOM",
+   "year": 2017,
+   "seed": 0,
+   "agent": 1.16,
+   "buy_and_hold": -4.47,
+   "same_exposure": -0.31,
+   "exposure": 0.068,
+   "trades": 34
+  },
+  {
+   "ticker": "XOM",
+   "year": 2017,
+   "seed": 1,
+   "agent": -2.81,
+   "buy_and_hold": -4.47,
+   "same_exposure": -0.57,
+   "exposure": 0.129,
+   "trades": 62
+  },
+  {
+   "ticker": "XOM",
+   "year": 2017,
+   "seed": 2,
+   "agent": 0.0,
+   "buy_and_hold": -4.47,
+   "same_exposure": -0.0,
+   "exposure": 0.0,
+   "trades": 0
+  },
+  {
+   "ticker": "XOM",
+   "year": 2017,
+   "seed": 3,
+   "agent": -0.41,
+   "buy_and_hold": -4.47,
+   "same_exposure": -0.02,
+   "exposure": 0.004,
+   "trades": 2
+  },
+  {
+   "ticker": "XOM",
+   "year": 2017,
+   "seed": 4,
+   "agent": 0.0,
+   "buy_and_hold": -4.47,
+   "same_exposure": -0.0,
+   "exposure": 0.0,
+   "trades": 0
+  },
+  {
+   "ticker": "XOM",
+   "year": 2018,
+   "seed": 0,
+   "agent": -0.04,
+   "buy_and_hold": -16.48,
+   "same_exposure": -2.26,
+   "exposure": 0.137,
+   "trades": 68
+  },
+  {
+   "ticker": "XOM",
+   "year": 2018,
+   "seed": 1,
+   "agent": -0.95,
+   "buy_and_hold": -16.48,
+   "same_exposure": -0.07,
+   "exposure": 0.004,
+   "trades": 2
+  },
+  {
+   "ticker": "XOM",
+   "year": 2018,
+   "seed": 2,
+   "agent": 0.0,
+   "buy_and_hold": -16.48,
+   "same_exposure": -0.0,
+   "exposure": 0.0,
+   "trades": 0
+  },
+  {
+   "ticker": "XOM",
+   "year": 2018,
+   "seed": 3,
+   "agent": 0.0,
+   "buy_and_hold": -16.48,
+   "same_exposure": -0.0,
+   "exposure": 0.0,
+   "trades": 0
+  },
+  {
+   "ticker": "XOM",
+   "year": 2018,
+   "seed": 4,
+   "agent": 0.0,
+   "buy_and_hold": -16.48,
+   "same_exposure": -0.0,
+   "exposure": 0.0,
+   "trades": 0
+  },
+  {
+   "ticker": "XOM",
+   "year": 2019,
+   "seed": 0,
+   "agent": 4.41,
+   "buy_and_hold": 4.92,
+   "same_exposure": 0.49,
+   "exposure": 0.1,
+   "trades": 50
+  },
+  {
+   "ticker": "XOM",
+   "year": 2019,
+   "seed": 1,
+   "agent": 4.41,
+   "buy_and_hold": 4.92,
+   "same_exposure": 0.49,
+   "exposure": 0.1,
+   "trades": 50
+  },
+  {
+   "ticker": "XOM",
+   "year": 2019,
+   "seed": 2,
+   "agent": 0.0,
+   "buy_and_hold": 4.92,
+   "same_exposure": 0.0,
+   "exposure": 0.0,
+   "trades": 0
+  },
+  {
+   "ticker": "XOM",
+   "year": 2019,
+   "seed": 3,
+   "agent": 8.08,
+   "buy_and_hold": 4.92,
+   "same_exposure": 1.12,
+   "exposure": 0.227,
+   "trades": 98
+  },
+  {
+   "ticker": "XOM",
+   "year": 2019,
+   "seed": 4,
+   "agent": 0.0,
+   "buy_and_hold": 4.92,
+   "same_exposure": 0.0,
+   "exposure": 0.0,
+   "trades": 0
+  },
+  {
+   "ticker": "XOM",
+   "year": 2020,
+   "seed": 0,
+   "agent": -2.69,
+   "buy_and_hold": -37.22,
+   "same_exposure": -6.06,
+   "exposure": 0.163,
+   "trades": 68
+  },
+  {
+   "ticker": "XOM",
+   "year": 2020,
+   "seed": 1,
+   "agent": -3.89,
+   "buy_and_hold": -37.22,
+   "same_exposure": -1.92,
+   "exposure": 0.052,
+   "trades": 26
+  },
+  {
+   "ticker": "XOM",
+   "year": 2020,
+   "seed": 2,
+   "agent": 8.35,
+   "buy_and_hold": -37.22,
+   "same_exposure": -1.48,
+   "exposure": 0.04,
+   "trades": 20
+  },
+  {
+   "ticker": "XOM",
+   "year": 2020,
+   "seed": 3,
+   "agent": 0.0,
+   "buy_and_hold": -37.22,
+   "same_exposure": -0.0,
+   "exposure": 0.0,
+   "trades": 0
+  },
+  {
+   "ticker": "XOM",
+   "year": 2020,
+   "seed": 4,
+   "agent": -3.89,
+   "buy_and_hold": -37.22,
+   "same_exposure": -1.92,
+   "exposure": 0.052,
+   "trades": 26
+  },
+  {
+   "ticker": "XOM",
+   "year": 2021,
+   "seed": 0,
+   "agent": 0.0,
+   "buy_and_hold": 56.51,
+   "same_exposure": 0.0,
+   "exposure": 0.0,
+   "trades": 0
+  },
+  {
+   "ticker": "XOM",
+   "year": 2021,
+   "seed": 1,
+   "agent": -8.26,
+   "buy_and_hold": 56.51,
+   "same_exposure": 1.58,
+   "exposure": 0.028,
+   "trades": 14
+  },
+  {
+   "ticker": "XOM",
+   "year": 2021,
+   "seed": 2,
+   "agent": 0.0,
+   "buy_and_hold": 56.51,
+   "same_exposure": 0.0,
+   "exposure": 0.0,
+   "trades": 0
+  },
+  {
+   "ticker": "XOM",
+   "year": 2021,
+   "seed": 3,
+   "agent": 0.0,
+   "buy_and_hold": 56.51,
+   "same_exposure": 0.0,
+   "exposure": 0.0,
+   "trades": 0
+  },
+  {
+   "ticker": "XOM",
+   "year": 2021,
+   "seed": 4,
+   "agent": 0.0,
+   "buy_and_hold": 56.51,
+   "same_exposure": 0.0,
+   "exposure": 0.0,
+   "trades": 0
+  },
+  {
+   "ticker": "XOM",
+   "year": 2022,
+   "seed": 0,
+   "agent": 1.77,
+   "buy_and_hold": 80.48,
+   "same_exposure": 9.01,
+   "exposure": 0.112,
+   "trades": 54
+  },
+  {
+   "ticker": "XOM",
+   "year": 2022,
+   "seed": 1,
+   "agent": 4.94,
+   "buy_and_hold": 80.48,
+   "same_exposure": 2.58,
+   "exposure": 0.032,
+   "trades": 16
+  },
+  {
+   "ticker": "XOM",
+   "year": 2022,
+   "seed": 2,
+   "agent": 0.0,
+   "buy_and_hold": 80.48,
+   "same_exposure": 0.0,
+   "exposure": 0.0,
+   "trades": 0
+  },
+  {
+   "ticker": "XOM",
+   "year": 2022,
+   "seed": 3,
+   "agent": 31.87,
+   "buy_and_hold": 80.48,
+   "same_exposure": 19.31,
+   "exposure": 0.24,
+   "trades": 120
+  },
+  {
+   "ticker": "XOM",
+   "year": 2022,
+   "seed": 4,
+   "agent": 54.65,
+   "buy_and_hold": 80.48,
+   "same_exposure": 21.25,
+   "exposure": 0.264,
+   "trades": 132
+  },
+  {
+   "ticker": "XOM",
+   "year": 2023,
+   "seed": 0,
+   "agent": 8.25,
+   "buy_and_hold": -2.93,
+   "same_exposure": -0.14,
+   "exposure": 0.048,
+   "trades": 21
+  },
+  {
+   "ticker": "XOM",
+   "year": 2023,
+   "seed": 1,
+   "agent": -1.69,
+   "buy_and_hold": -2.93,
+   "same_exposure": -0.62,
+   "exposure": 0.213,
+   "trades": 90
+  },
+  {
+   "ticker": "XOM",
+   "year": 2023,
+   "seed": 2,
+   "agent": 0.58,
+   "buy_and_hold": -2.93,
+   "same_exposure": -0.41,
+   "exposure": 0.141,
+   "trades": 33
+  },
+  {
+   "ticker": "XOM",
+   "year": 2023,
+   "seed": 3,
+   "agent": 5.99,
+   "buy_and_hold": -2.93,
+   "same_exposure": -0.6,
+   "exposure": 0.205,
+   "trades": 86
+  },
+  {
+   "ticker": "XOM",
+   "year": 2023,
+   "seed": 4,
+   "agent": 5.22,
+   "buy_and_hold": -2.93,
+   "same_exposure": -1.05,
+   "exposure": 0.357,
+   "trades": 166
+  },
+  {
+   "ticker": "XOM",
+   "year": 2024,
+   "seed": 0,
+   "agent": 3.05,
+   "buy_and_hold": 8.67,
+   "same_exposure": 0.38,
+   "exposure": 0.044,
+   "trades": 22
+  },
+  {
+   "ticker": "XOM",
+   "year": 2024,
+   "seed": 1,
+   "agent": 0.0,
+   "buy_and_hold": 8.67,
+   "same_exposure": 0.0,
+   "exposure": 0.0,
+   "trades": 0
+  },
+  {
+   "ticker": "XOM",
+   "year": 2024,
+   "seed": 2,
+   "agent": 1.68,
+   "buy_and_hold": 8.67,
+   "same_exposure": 1.6,
+   "exposure": 0.185,
+   "trades": 90
+  },
+  {
+   "ticker": "XOM",
+   "year": 2024,
+   "seed": 3,
+   "agent": 6.78,
+   "buy_and_hold": 8.67,
+   "same_exposure": 1.08,
+   "exposure": 0.124,
+   "trades": 54
+  },
+  {
+   "ticker": "XOM",
+   "year": 2024,
+   "seed": 4,
+   "agent": 3.05,
+   "buy_and_hold": 8.67,
+   "same_exposure": 0.38,
+   "exposure": 0.044,
+   "trades": 22
+  },
+  {
+   "ticker": "XOM",
+   "year": 2025,
+   "seed": 0,
+   "agent": 0.48,
+   "buy_and_hold": 16.26,
+   "same_exposure": 1.31,
+   "exposure": 0.081,
+   "trades": 36
+  },
+  {
+   "ticker": "XOM",
+   "year": 2025,
+   "seed": 1,
+   "agent": 0.0,
+   "buy_and_hold": 16.26,
+   "same_exposure": 0.0,
+   "exposure": 0.0,
+   "trades": 0
+  },
+  {
+   "ticker": "XOM",
+   "year": 2025,
+   "seed": 2,
+   "agent": 9.17,
+   "buy_and_hold": 16.26,
+   "same_exposure": 0.46,
+   "exposure": 0.028,
+   "trades": 12
+  },
+  {
+   "ticker": "XOM",
+   "year": 2025,
+   "seed": 3,
+   "agent": 15.54,
+   "buy_and_hold": 16.26,
+   "same_exposure": 1.05,
+   "exposure": 0.065,
+   "trades": 26
+  },
+  {
+   "ticker": "XOM",
+   "year": 2025,
+   "seed": 4,
+   "agent": -8.93,
+   "buy_and_hold": 16.26,
+   "same_exposure": 0.79,
+   "exposure": 0.048,
+   "trades": 24
+  },
+  {
+   "ticker": "KO",
+   "year": 2012,
+   "seed": 0,
+   "agent": 10.51,
+   "buy_and_hold": 6.27,
+   "same_exposure": 1.33,
+   "exposure": 0.212,
+   "trades": 91
+  },
+  {
+   "ticker": "KO",
+   "year": 2012,
+   "seed": 1,
+   "agent": 3.01,
+   "buy_and_hold": 6.27,
+   "same_exposure": 1.43,
+   "exposure": 0.229,
+   "trades": 81
+  },
+  {
+   "ticker": "KO",
+   "year": 2012,
+   "seed": 2,
+   "agent": 3.82,
+   "buy_and_hold": 6.27,
+   "same_exposure": 1.41,
+   "exposure": 0.224,
+   "trades": 94
+  },
+  {
+   "ticker": "KO",
+   "year": 2012,
+   "seed": 3,
+   "agent": 0.29,
+   "buy_and_hold": 6.27,
+   "same_exposure": 1.51,
+   "exposure": 0.241,
+   "trades": 53
+  },
+  {
+   "ticker": "KO",
+   "year": 2012,
+   "seed": 4,
+   "agent": 0.98,
+   "buy_and_hold": 6.27,
+   "same_exposure": 0.31,
+   "exposure": 0.049,
+   "trades": 4
+  },
+  {
+   "ticker": "KO",
+   "year": 2013,
+   "seed": 0,
+   "agent": 0.0,
+   "buy_and_hold": 13.02,
+   "same_exposure": 0.0,
+   "exposure": 0.0,
+   "trades": 0
+  },
+  {
+   "ticker": "KO",
+   "year": 2013,
+   "seed": 1,
+   "agent": 10.99,
+   "buy_and_hold": 13.02,
+   "same_exposure": 4.11,
+   "exposure": 0.316,
+   "trades": 40
+  },
+  {
+   "ticker": "KO",
+   "year": 2013,
+   "seed": 2,
+   "agent": 16.55,
+   "buy_and_hold": 13.02,
+   "same_exposure": 4.0,
+   "exposure": 0.307,
+   "trades": 70
+  },
+  {
+   "ticker": "KO",
+   "year": 2013,
+   "seed": 3,
+   "agent": -1.28,
+   "buy_and_hold": 13.02,
+   "same_exposure": 1.28,
+   "exposure": 0.098,
+   "trades": 40
+  },
+  {
+   "ticker": "KO",
+   "year": 2013,
+   "seed": 4,
+   "agent": 3.82,
+   "buy_and_hold": 13.02,
+   "same_exposure": 3.2,
+   "exposure": 0.246,
+   "trades": 66
+  },
+  {
+   "ticker": "KO",
+   "year": 2014,
+   "seed": 0,
+   "agent": -3.02,
+   "buy_and_hold": 6.95,
+   "same_exposure": 0.65,
+   "exposure": 0.093,
+   "trades": 46
+  },
+  {
+   "ticker": "KO",
+   "year": 2014,
+   "seed": 1,
+   "agent": -3.02,
+   "buy_and_hold": 6.95,
+   "same_exposure": 0.65,
+   "exposure": 0.093,
+   "trades": 46
+  },
+  {
+   "ticker": "KO",
+   "year": 2014,
+   "seed": 2,
+   "agent": -1.98,
+   "buy_and_hold": 6.95,
+   "same_exposure": 1.27,
+   "exposure": 0.182,
+   "trades": 90
+  },
+  {
+   "ticker": "KO",
+   "year": 2014,
+   "seed": 3,
+   "agent": 6.91,
+   "buy_and_hold": 6.95,
+   "same_exposure": 1.66,
+   "exposure": 0.239,
+   "trades": 120
+  },
+  {
+   "ticker": "KO",
+   "year": 2014,
+   "seed": 4,
+   "agent": 0.0,
+   "buy_and_hold": 6.95,
+   "same_exposure": 0.0,
+   "exposure": 0.0,
+   "trades": 0
+  },
+  {
+   "ticker": "KO",
+   "year": 2015,
+   "seed": 0,
+   "agent": 3.02,
+   "buy_and_hold": 5.34,
+   "same_exposure": 1.49,
+   "exposure": 0.278,
+   "trades": 129
+  },
+  {
+   "ticker": "KO",
+   "year": 2015,
+   "seed": 1,
+   "agent": 2.75,
+   "buy_and_hold": 5.34,
+   "same_exposure": 0.75,
+   "exposure": 0.141,
+   "trades": 64
+  },
+  {
+   "ticker": "KO",
+   "year": 2015,
+   "seed": 2,
+   "agent": -3.45,
+   "buy_and_hold": 5.34,
+   "same_exposure": 0.84,
+   "exposure": 0.157,
+   "trades": 73
+  },
+  {
+   "ticker": "KO",
+   "year": 2015,
+   "seed": 3,
+   "agent": -6.24,
+   "buy_and_hold": 5.34,
+   "same_exposure": 0.95,
+   "exposure": 0.177,
+   "trades": 58
+  },
+  {
+   "ticker": "KO",
+   "year": 2015,
+   "seed": 4,
+   "agent": 7.34,
+   "buy_and_hold": 5.34,
+   "same_exposure": 1.21,
+   "exposure": 0.226,
+   "trades": 52
+  },
+  {
+   "ticker": "KO",
+   "year": 2016,
+   "seed": 0,
+   "agent": 5.47,
+   "buy_and_hold": 0.96,
+   "same_exposure": 0.2,
+   "exposure": 0.211,
+   "trades": 64
+  },
+  {
+   "ticker": "KO",
+   "year": 2016,
+   "seed": 1,
+   "agent": 5.82,
+   "buy_and_hold": 0.96,
+   "same_exposure": 0.14,
+   "exposure": 0.146,
+   "trades": 38
+  },
+  {
+   "ticker": "KO",
+   "year": 2016,
+   "seed": 2,
+   "agent": 0.0,
+   "buy_and_hold": 0.96,
+   "same_exposure": 0.0,
+   "exposure": 0.0,
+   "trades": 0
+  },
+  {
+   "ticker": "KO",
+   "year": 2016,
+   "seed": 3,
+   "agent": 5.82,
+   "buy_and_hold": 0.96,
+   "same_exposure": 0.14,
+   "exposure": 0.146,
+   "trades": 38
+  },
+  {
+   "ticker": "KO",
+   "year": 2016,
+   "seed": 4,
+   "agent": 6.21,
+   "buy_and_hold": 0.96,
+   "same_exposure": 0.21,
+   "exposure": 0.223,
+   "trades": 86
+  },
+  {
+   "ticker": "KO",
+   "year": 2017,
+   "seed": 0,
+   "agent": 4.84,
+   "buy_and_hold": 13.45,
+   "same_exposure": 4.54,
+   "exposure": 0.337,
+   "trades": 35
+  },
+  {
+   "ticker": "KO",
+   "year": 2017,
+   "seed": 1,
+   "agent": 2.93,
+   "buy_and_hold": 13.45,
+   "same_exposure": 0.7,
+   "exposure": 0.052,
+   "trades": 10
+  },
+  {
+   "ticker": "KO",
+   "year": 2017,
+   "seed": 2,
+   "agent": 2.99,
+   "buy_and_hold": 13.45,
+   "same_exposure": 2.0,
+   "exposure": 0.149,
+   "trades": 35
+  },
+  {
+   "ticker": "KO",
+   "year": 2017,
+   "seed": 3,
+   "agent": 8.66,
+   "buy_and_hold": 13.45,
+   "same_exposure": 3.13,
+   "exposure": 0.233,
+   "trades": 37
+  },
+  {
+   "ticker": "KO",
+   "year": 2017,
+   "seed": 4,
+   "agent": 7.66,
+   "buy_and_hold": 13.45,
+   "same_exposure": 1.51,
+   "exposure": 0.112,
+   "trades": 47
+  },
+  {
+   "ticker": "KO",
+   "year": 2018,
+   "seed": 0,
+   "agent": 4.84,
+   "buy_and_hold": 7.57,
+   "same_exposure": 2.43,
+   "exposure": 0.321,
+   "trades": 43
+  },
+  {
+   "ticker": "KO",
+   "year": 2018,
+   "seed": 1,
+   "agent": 6.59,
+   "buy_and_hold": 7.57,
+   "same_exposure": 2.49,
+   "exposure": 0.329,
+   "trades": 35
+  },
+  {
+   "ticker": "KO",
+   "year": 2018,
+   "seed": 2,
+   "agent": -1.71,
+   "buy_and_hold": 7.57,
+   "same_exposure": 2.58,
+   "exposure": 0.341,
+   "trades": 15
+  },
+  {
+   "ticker": "KO",
+   "year": 2018,
+   "seed": 3,
+   "agent": 2.16,
+   "buy_and_hold": 7.57,
+   "same_exposure": 3.1,
+   "exposure": 0.41,
+   "trades": 29
+  },
+  {
+   "ticker": "KO",
+   "year": 2018,
+   "seed": 4,
+   "agent": 0.23,
+   "buy_and_hold": 7.57,
+   "same_exposure": 2.68,
+   "exposure": 0.353,
+   "trades": 29
+  },
+  {
+   "ticker": "KO",
+   "year": 2019,
+   "seed": 0,
+   "agent": 14.63,
+   "buy_and_hold": 21.68,
+   "same_exposure": 4.83,
+   "exposure": 0.223,
+   "trades": 108
+  },
+  {
+   "ticker": "KO",
+   "year": 2019,
+   "seed": 1,
+   "agent": 12.54,
+   "buy_and_hold": 21.68,
+   "same_exposure": 6.67,
+   "exposure": 0.308,
+   "trades": 146
+  },
+  {
+   "ticker": "KO",
+   "year": 2019,
+   "seed": 2,
+   "agent": 6.87,
+   "buy_and_hold": 21.68,
+   "same_exposure": 6.49,
+   "exposure": 0.3,
+   "trades": 112
+  },
+  {
+   "ticker": "KO",
+   "year": 2019,
+   "seed": 3,
+   "agent": 4.2,
+   "buy_and_hold": 21.68,
+   "same_exposure": 2.19,
+   "exposure": 0.101,
+   "trades": 40
+  },
+  {
+   "ticker": "KO",
+   "year": 2019,
+   "seed": 4,
+   "agent": 10.77,
+   "buy_and_hold": 21.68,
+   "same_exposure": 9.13,
+   "exposure": 0.421,
+   "trades": 66
+  },
+  {
+   "ticker": "KO",
+   "year": 2020,
+   "seed": 0,
+   "agent": 0.39,
+   "buy_and_hold": 3.14,
+   "same_exposure": 0.14,
+   "exposure": 0.044,
+   "trades": 12
+  },
+  {
+   "ticker": "KO",
+   "year": 2020,
+   "seed": 1,
+   "agent": -1.47,
+   "buy_and_hold": 3.14,
+   "same_exposure": 0.43,
+   "exposure": 0.135,
+   "trades": 52
+  },
+  {
+   "ticker": "KO",
+   "year": 2020,
+   "seed": 2,
+   "agent": -3.08,
+   "buy_and_hold": 3.14,
+   "same_exposure": 0.29,
+   "exposure": 0.092,
+   "trades": 28
+  },
+  {
+   "ticker": "KO",
+   "year": 2020,
+   "seed": 3,
+   "agent": -2.3,
+   "buy_and_hold": 3.14,
+   "same_exposure": 0.34,
+   "exposure": 0.108,
+   "trades": 32
+  },
+  {
+   "ticker": "KO",
+   "year": 2020,
+   "seed": 4,
+   "agent": 8.12,
+   "buy_and_hold": 3.14,
+   "same_exposure": 0.35,
+   "exposure": 0.112,
+   "trades": 26
+  },
+  {
+   "ticker": "KO",
+   "year": 2021,
+   "seed": 0,
+   "agent": -13.35,
+   "buy_and_hold": 15.76,
+   "same_exposure": 2.4,
+   "exposure": 0.152,
+   "trades": 52
+  },
+  {
+   "ticker": "KO",
+   "year": 2021,
+   "seed": 1,
+   "agent": -0.2,
+   "buy_and_hold": 15.76,
+   "same_exposure": 1.83,
+   "exposure": 0.116,
+   "trades": 44
+  },
+  {
+   "ticker": "KO",
+   "year": 2021,
+   "seed": 2,
+   "agent": -0.63,
+   "buy_and_hold": 15.76,
+   "same_exposure": 0.44,
+   "exposure": 0.028,
+   "trades": 12
+  },
+  {
+   "ticker": "KO",
+   "year": 2021,
+   "seed": 3,
+   "agent": -11.26,
+   "buy_and_hold": 15.76,
+   "same_exposure": 4.16,
+   "exposure": 0.264,
+   "trades": 106
+  },
+  {
+   "ticker": "KO",
+   "year": 2021,
+   "seed": 4,
+   "agent": -2.48,
+   "buy_and_hold": 15.76,
+   "same_exposure": 4.79,
+   "exposure": 0.304,
+   "trades": 90
+  },
+  {
+   "ticker": "KO",
+   "year": 2022,
+   "seed": 0,
+   "agent": -4.97,
+   "buy_and_hold": 10.44,
+   "same_exposure": 1.17,
+   "exposure": 0.112,
+   "trades": 53
+  },
+  {
+   "ticker": "KO",
+   "year": 2022,
+   "seed": 1,
+   "agent": 14.9,
+   "buy_and_hold": 10.44,
+   "same_exposure": 1.43,
+   "exposure": 0.137,
+   "trades": 68
+  },
+  {
+   "ticker": "KO",
+   "year": 2022,
+   "seed": 2,
+   "agent": -2.37,
+   "buy_and_hold": 10.44,
+   "same_exposure": 0.34,
+   "exposure": 0.032,
+   "trades": 16
+  },
+  {
+   "ticker": "KO",
+   "year": 2022,
+   "seed": 3,
+   "agent": 0.6,
+   "buy_and_hold": 10.44,
+   "same_exposure": 2.94,
+   "exposure": 0.281,
+   "trades": 140
+  },
+  {
+   "ticker": "KO",
+   "year": 2022,
+   "seed": 4,
+   "agent": -5.08,
+   "buy_and_hold": 10.44,
+   "same_exposure": 1.68,
+   "exposure": 0.161,
+   "trades": 78
+  },
+  {
+   "ticker": "KO",
+   "year": 2023,
+   "seed": 0,
+   "agent": -0.85,
+   "buy_and_hold": -3.43,
+   "same_exposure": -0.27,
+   "exposure": 0.077,
+   "trades": 40
+  },
+  {
+   "ticker": "KO",
+   "year": 2023,
+   "seed": 1,
+   "agent": 1.66,
+   "buy_and_hold": -3.43,
+   "same_exposure": -0.33,
+   "exposure": 0.098,
+   "trades": 40
+  },
+  {
+   "ticker": "KO",
+   "year": 2023,
+   "seed": 2,
+   "agent": 0.36,
+   "buy_and_hold": -3.43,
+   "same_exposure": -0.01,
+   "exposure": 0.004,
+   "trades": 2
+  },
+  {
+   "ticker": "KO",
+   "year": 2023,
+   "seed": 3,
+   "agent": 2.82,
+   "buy_and_hold": -3.43,
+   "same_exposure": -0.89,
+   "exposure": 0.26,
+   "trades": 86
+  },
+  {
+   "ticker": "KO",
+   "year": 2023,
+   "seed": 4,
+   "agent": 0.0,
+   "buy_and_hold": -3.43,
+   "same_exposure": -0.0,
+   "exposure": 0.0,
+   "trades": 0
+  },
+  {
+   "ticker": "KO",
+   "year": 2024,
+   "seed": 0,
+   "agent": 1.22,
+   "buy_and_hold": 7.26,
+   "same_exposure": 1.98,
+   "exposure": 0.272,
+   "trades": 135
+  },
+  {
+   "ticker": "KO",
+   "year": 2024,
+   "seed": 1,
+   "agent": 2.09,
+   "buy_and_hold": 7.26,
+   "same_exposure": 1.83,
+   "exposure": 0.252,
+   "trades": 96
+  },
+  {
+   "ticker": "KO",
+   "year": 2024,
+   "seed": 2,
+   "agent": 1.44,
+   "buy_and_hold": 7.26,
+   "same_exposure": 0.77,
+   "exposure": 0.106,
+   "trades": 54
+  },
+  {
+   "ticker": "KO",
+   "year": 2024,
+   "seed": 3,
+   "agent": -1.4,
+   "buy_and_hold": 7.26,
+   "same_exposure": 0.86,
+   "exposure": 0.118,
+   "trades": 26
+  },
+  {
+   "ticker": "KO",
+   "year": 2024,
+   "seed": 4,
+   "agent": 0.0,
+   "buy_and_hold": 7.26,
+   "same_exposure": 0.0,
+   "exposure": 0.0,
+   "trades": 0
+  },
+  {
+   "ticker": "KO",
+   "year": 2025,
+   "seed": 0,
+   "agent": 7.36,
+   "buy_and_hold": 16.39,
+   "same_exposure": 5.09,
+   "exposure": 0.31,
+   "trades": 44
+  },
+  {
+   "ticker": "KO",
+   "year": 2025,
+   "seed": 1,
+   "agent": 8.64,
+   "buy_and_hold": 16.39,
+   "same_exposure": 4.62,
+   "exposure": 0.282,
+   "trades": 110
+  },
+  {
+   "ticker": "KO",
+   "year": 2025,
+   "seed": 2,
+   "agent": -9.41,
+   "buy_and_hold": 16.39,
+   "same_exposure": 3.5,
+   "exposure": 0.214,
+   "trades": 100
+  },
+  {
+   "ticker": "KO",
+   "year": 2025,
+   "seed": 3,
+   "agent": 11.0,
+   "buy_and_hold": 16.39,
+   "same_exposure": 4.89,
+   "exposure": 0.298,
+   "trades": 65
+  },
+  {
+   "ticker": "KO",
+   "year": 2025,
+   "seed": 4,
+   "agent": 9.88,
+   "buy_and_hold": 16.39,
+   "same_exposure": 1.85,
+   "exposure": 0.113,
+   "trades": 54
+  }
+ ]
+}

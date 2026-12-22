@@ -33,6 +33,7 @@ against buy-and-hold.
 python week4/final_project.py                                            # original setup: AAPL 2018-2022, in-sample
 python week4/final_project.py --state features --split-date 2022-01-01   # train 2018-2021, test on 2022
 python week4/final_project.py --ticker MSFT --episodes 500 --seed 1 --plot equity.png
+python week4/walk_forward.py                                             # five stocks, 2012-2025 (about 10 minutes)
 python week4/final_project.py --help                                     # all options
 ```
 
@@ -52,8 +53,28 @@ starting cash $10,000, one share at a time:
 - The in-sample number is memorization: the time-indexed agent learns what to do on each specific date it was
   trained on, which says nothing about future trading.
 - Out of sample, the agent lost less than buy-and-hold in all six seeds, but it never made money. 2022 was a falling
-  year for AAPL, so the edge comes from holding the stock less often, not from predicting moves; on a rising test year
-  the same behaviour would likely lag buy-and-hold (not tested here).
+  year for AAPL, and the agent held the stock on few days. The next test shows what happens in other years.
+
+### Walk-forward test: five stocks, 2012-2025
+
+[`week4/walk_forward.py`](week4/walk_forward.py) repeats the out-of-sample test for AAPL, MSFT, JPM, XOM and KO in every
+year from 2012 to 2025: train on the four years before, trade the test year, five seeds (350 runs, prices downloaded on
+2026-12-23). P&L is in percent of the share price at the start of the year, before costs. "Same exposure" is a constant
+fraction of a share equal to the fraction of days the agent held one, so it earns what being in the market that much earns
+without any timing.
+
+| Test years | Stock-years | Agent | Buy-and-hold | Same exposure | Agent beats buy-and-hold | Agent beats same exposure |
+|---|---:|---:|---:|---:|---:|---:|
+| All | 70 | +4.6% | +19.2% | +3.4% | 15 | 43 |
+| Stock rose | 56 | +5.8% | +27.2% | +4.8% | 2 | 33 |
+| Stock fell | 14 | −0.2% | −12.6% | −2.1% | 13 | 10 |
+
+- **Buy-and-hold wins.** The agent holds the stock on only 16% of days. That protects it in falling years and costs it far
+  more in rising ones; the 2022 result above is the favourable case.
+- **Any timing skill is too small to use.** Against the same exposure the agent gains +1.2 points (95% interval +0.1 to
+  +2.5, resampling years), but it makes 56 trades a year, so a cost of about 0.02% per trade would cancel that. It also
+  trades at the same closing price it decides on, which a real trader could not quite do.
+- All five are large companies that are still successful today, which flatters buy-and-hold.
 
 ### Fixes compared with the first version of the script
 
@@ -75,8 +96,8 @@ fixed, so numbers from the first version are not comparable:
   `--state features --split-date ...` for an out-of-sample test.
 - One share against $10,000 of cash keeps both strategies' returns small; there are no transaction costs, slippage
   or short selling.
-- A single seed and ticker is not evidence of a trading edge; compare several seeds and periods before drawing
-  conclusions.
+- The default run is a single seed and ticker, which is not evidence of a trading edge; the walk-forward test above is the
+  one to judge the agent by.
 
 ## Weekly progress
 
