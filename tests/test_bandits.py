@@ -24,7 +24,7 @@ def test_greedy_can_lock_onto_a_bad_arm_but_ucb_tries_every_arm():
     bandits = [wb.Bandit(m, 0.01, rng) for m in (0.5, 1.0, 2.0)]
     _, ucb_actions = wb.run_ucb(bandits, c=2, iters=50, rng=rng, return_actions=True)
     assert ucb_actions[:3] and set(ucb_actions[:3]) == {0, 1, 2}
-    _, opt_actions = wb.run_optimistic_greedy(bandits, Q1=10, iters=50, rng=rng, return_actions=True)
+    _, opt_actions = wb.run_optimistic_greedy(bandits, Q1=10, iters=100, rng=rng, return_actions=True)
     assert set(opt_actions[:3]) == {0, 1, 2}  # optimism forces initial exploration
     assert opt_actions[-1] == 2
 
@@ -40,3 +40,13 @@ def test_compare_is_seeded_and_exploration_beats_greedy():
     a = wb.compare(runs=30, iters=300, seed=5)
     assert a == wb.compare(runs=30, iters=300, seed=5)
     assert a["eps-greedy (0.1)"][1] > a["greedy"][1]
+
+
+def test_optimistic_start_is_not_erased_by_the_first_pull():
+    # With a sample average the first pull would replace Q1, so every Q1 would give the same run.
+    def actions(q1):
+        rng = np.random.default_rng(3)
+        bandits, _ = wb.make_testbed(10, rng)
+        return wb.run_optimistic_greedy(bandits, Q1=q1, iters=200, rng=rng, return_actions=True)[1]
+
+    assert actions(5) != actions(50)

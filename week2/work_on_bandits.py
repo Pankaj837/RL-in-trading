@@ -38,8 +38,11 @@ def argmax_random_tiebreak(values: Sequence[float], rng: np.random.Generator) ->
     return ties[0] if len(ties) == 1 else ties[int(rng.integers(len(ties)))]
 
 
-def _run(bandits, iters, rng, q_init, select):
-    """Shared loop: pick an arm with ``select(Q, N, t)``, pull it, update its sample-average estimate."""
+def _run(bandits, iters, rng, q_init, select, alpha=None):
+    """Shared loop: pick an arm with ``select(Q, N, t)``, pull it, update its estimate.
+
+    The update is the incremental sample average, or a constant step size ``alpha`` if one is given.
+    """
     Q = [float(q_init)] * len(bandits)
     N = [0] * len(bandits)
     rewards, actions = [], []
@@ -47,7 +50,10 @@ def _run(bandits, iters, rng, q_init, select):
         a = select(Q, N, t)
         r = bandits[a].pullLever()
         N[a] += 1
-        Q[a] += (r - Q[a]) / N[a]  # incremental sample average
+        if alpha is None:
+            Q[a] += (r - Q[a]) / N[a]  # incremental sample average
+        else:
+            Q[a] += alpha * (r - Q[a])  # constant step size
         rewards.append(r)
         actions.append(a)
     return rewards, actions
@@ -76,10 +82,12 @@ def run_epsilon_greedy(bandits, epsilon, iters=1000, rng=None, return_actions=Fa
     return (rewards, actions) if return_actions else rewards
 
 
-# Optimistic initial values (purely greedy by default, as in Sutton & Barto fig. 2.3)
-def run_optimistic_greedy(bandits, Q1=10, epsilon=0.0, iters=1000, rng=None, return_actions=False):
+# Optimistic initial values (purely greedy by default, as in Sutton & Barto fig. 2.3). Like the book this uses a
+# constant step size: with a sample average the first pull of an arm would overwrite Q1 entirely, so the value of
+# Q1 would make no difference.
+def run_optimistic_greedy(bandits, Q1=10, epsilon=0.0, iters=1000, rng=None, return_actions=False, alpha=0.1):
     rng = rng if rng is not None else np.random.default_rng()
-    rewards, actions = _run(bandits, iters, rng, Q1, _epsilon_greedy_selector(epsilon, rng))
+    rewards, actions = _run(bandits, iters, rng, Q1, _epsilon_greedy_selector(epsilon, rng), alpha)
     return (rewards, actions) if return_actions else rewards
 
 
