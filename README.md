@@ -26,8 +26,8 @@ against buy-and-hold.
 - **Evaluation:** the trained agent runs greedily (no exploration) and its final portfolio value is compared with a
   **buy-and-hold** baseline (buy one share on the first day, hold to the last). With `--split-date` the agent is
   trained only on data before that date and tested on the rest (out-of-sample)
-- **Takeaway:** tabular Q-learning struggles with noisy, continuous market data; natural next steps are function
-  approximation (deep RL), richer technical-indicator features, transaction costs and risk-aware rewards
+- **Takeaway:** tabular Q-learning struggles with noisy, continuous market data; the first next step is a decaying step
+  size (see the walk-forward test), then function approximation (deep RL), richer technical-indicator features, transaction costs and risk-aware rewards
 
 ```bash
 python week4/final_project.py                                            # original setup: AAPL 2018-2022, in-sample
@@ -52,8 +52,10 @@ starting cash $10,000, one share at a time:
 
 - The in-sample number is memorization: the time-indexed agent learns what to do on each specific date it was
   trained on, which says nothing about future trading.
-- Out of sample, the agent lost less than buy-and-hold in all six seeds, but it never made money. 2022 was a falling
-  year for AAPL, and the agent held the stock on few days. The next test shows what happens in other years.
+- Out of sample, the agent lost less than buy-and-hold in all six seeds, and none of them made money. Single results are
+  very unstable, though: the walk-forward run below repeats seeds 0-4 on a later download of the same prices and gives
+  −11.6% to +3.7% of the share price. 2022 was a falling year for AAPL, and the agent held the stock on few days. The next
+  test shows what happens in other years.
 
 ### Walk-forward test: five stocks, 2012-2025
 
@@ -71,9 +73,15 @@ without any timing.
 
 - **Buy-and-hold wins.** The agent holds the stock on only 16% of days. That protects it in falling years and costs it far
   more in rising ones; the 2022 result above is the favourable case.
-- **Any timing skill is too small to use.** Against the same exposure the agent gains +1.2 points (95% interval +0.1 to
-  +2.5, resampling years), but it makes 56 trades a year, so a cost of about 0.02% per trade would cancel that. It also
-  trades at the same closing price it decides on, which a real trader could not quite do.
+- **This is not evidence of timing skill.** Against the same exposure the agent gains +1.2 points (95% interval +0.1 to
+  +2.5, resampling years), but most of that comes from one stock: MSFT +4.8, the other four +0.4 on average. A t-interval
+  over the 14 years (−0.2 to +2.7) includes zero. The agent also makes 56 trades a year, so a cost of about 0.02% per trade
+  would cancel the gain, and it trades at the same closing price it decides on, which a real trader could not quite do.
+- **The low exposure comes largely from the learner, not from the market.** In
+  [`step_size_check.py`](week4/step_size_check.py), on 16 synthetic price series (random walks with
+  a drift of 0.08% a day, nothing to time) the agent also held on only 20% of days and earned 5% against 17% for
+  buy-and-hold. With a step size that shrinks with the visits (1/N^0.8 instead of 0.1), on the same series, it held on 62%
+  of days and earned 17%. A constant step size follows the latest noisy rewards, so a few bad days can put it off buying.
 - All five are large companies that are still successful today, which flatters buy-and-hold.
 
 ### Fixes compared with the first version of the script
@@ -95,7 +103,7 @@ fixed, so numbers from the first version are not comparable:
   2018-2022 prices, so its result says how well it fits that history, not how it would trade in the future. Use
   `--state features --split-date ...` for an out-of-sample test.
 - One share against $10,000 of cash keeps both strategies' returns small; there are no transaction costs, slippage
-  or short selling.
+  or short selling, and cash earns no interest, although the agent is out of the market on most days.
 - The default run is a single seed and ticker, which is not evidence of a trading edge; the walk-forward test above is the
   one to judge the agent by.
 
@@ -113,7 +121,7 @@ fixed, so numbers from the first version are not comparable:
 ```bash
 pip install -r requirements.txt
 python week1/week1-numpy_assignment.py
-python week2/work_on_bandits.py         # compares bandit strategies on the 10-armed testbed (about 15 s)
+python week2/work_on_bandits.py         # compares bandit strategies on the 10-armed testbed (under a minute)
 python week3/Assignment3.py             # validates the MDPs and solves them with value iteration
 python week4/final_project.py           # downloads AAPL prices, trains the agent, compares with buy-and-hold
 ```
@@ -126,7 +134,7 @@ ruff check .
 pytest
 ```
 
-The tests run offline in about 10 seconds: the trading environment, the Q-learning update and the train/test split
+The tests run offline in under a minute: the trading environment, the Q-learning update and the train/test split
 are checked on synthetic price series (yfinance is never called), plus the bandit algorithms and both MDPs. CI runs
 the same commands on every push.
 

@@ -112,25 +112,29 @@ STRATEGIES = {
 }
 
 
-def compare(runs: int = 200, iters: int = 1000, k: int = 10, seed: int = 0) -> dict[str, tuple[float, float]]:
-    """Average reward per step and % optimal action over the last half of each run, averaged over ``runs``."""
+def compare(runs: int = 1000, iters: int = 1000, k: int = 10, seed: int = 0) -> dict[str, tuple[float, float, float]]:
+    """Average reward, its standard error and % optimal action over the last half of each run, averaged over ``runs``.
+
+    Every run has its own generators. With one generator for everything the testbeds would differ between the
+    strategies, because the strategies use different numbers of random draws.
+    """
     results = {}
     for name, strategy in STRATEGIES.items():
-        rng = np.random.default_rng(seed)  # same sequence of testbeds for every strategy
         avg_rewards, pct_optimal = [], []
-        for _ in range(runs):
-            bandits, means = make_testbed(k, rng)
-            rewards, actions = strategy(bandits, iters, rng)
+        for run in range(runs):
+            bandits, means = make_testbed(k, np.random.default_rng([seed, run, 0]))  # the same for every strategy
+            rewards, actions = strategy(bandits, iters, np.random.default_rng([seed, run, 1]))
             half = iters // 2
             avg_rewards.append(np.mean(rewards[half:]))
             pct_optimal.append(np.mean(np.asarray(actions[half:]) == int(np.argmax(means))))
-        results[name] = (float(np.mean(avg_rewards)), 100.0 * float(np.mean(pct_optimal)))
+        std_error = float(np.std(avg_rewards, ddof=1) / math.sqrt(runs)) if runs > 1 else float("nan")
+        results[name] = (float(np.mean(avg_rewards)), std_error, 100.0 * float(np.mean(pct_optimal)))
     return results
 
 
-def main(argv: Sequence[str] | None = None) -> dict[str, tuple[float, float]]:
+def main(argv: Sequence[str] | None = None) -> dict[str, tuple[float, float, float]]:
     p = argparse.ArgumentParser(description="Compare bandit strategies on the 10-armed testbed.")
-    p.add_argument("--runs", type=int, default=200)
+    p.add_argument("--runs", type=int, default=1000)
     p.add_argument("--iters", type=int, default=1000)
     p.add_argument("--seed", type=int, default=0)
     args = p.parse_args(argv)
@@ -138,9 +142,9 @@ def main(argv: Sequence[str] | None = None) -> dict[str, tuple[float, float]]:
     results = compare(args.runs, args.iters, seed=args.seed)
     print(f"10-armed testbed, {args.runs} runs x {args.iters} steps (seed {args.seed}); metrics over the last "
           f"{args.iters - args.iters // 2} steps")
-    print(f"{'strategy':<26}{'avg reward':>12}{'% optimal':>12}")
-    for name, (reward, optimal) in results.items():
-        print(f"{name:<26}{reward:>12.3f}{optimal:>11.1f}%")
+    print(f"{'strategy':<26}{'avg reward':>12}{'std error':>12}{'% optimal':>12}")
+    for name, (reward, std_error, optimal) in results.items():
+        print(f"{name:<26}{reward:>12.3f}{std_error:>12.3f}{optimal:>11.1f}%")
     return results
 
 

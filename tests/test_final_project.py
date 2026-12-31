@@ -164,3 +164,31 @@ def test_main_defaults_reproduce_original_setup(capsys, tmp_path):
     args = fp.parse_args([])
     assert (args.episodes, args.alpha, args.gamma, args.epsilon, args.state) == (200, 0.1, 0.95, 0.1, "time")
     assert "Buy-and-hold" in capsys.readouterr().out
+
+
+def test_prices_after_the_split_do_not_reach_training():
+    prices = series(100 + np.cumsum(np.random.default_rng(4).normal(size=300)))
+    changed = prices.copy()
+    changed[changed.index >= "2020-10-01"] *= np.linspace(0.5, 2.0, int((changed.index >= "2020-10-01").sum()))
+    reports = [fp.run_experiment(p, state="features", split_date="2020-10-01", episodes=20, seed=0)
+               for p in (prices, changed)]
+    np.testing.assert_array_equal(reports[0][0].agent.values, reports[1][0].agent.values)
+    assert not np.array_equal(reports[0][1].baseline.values, reports[1][1].baseline.values)
+
+
+def test_training_uses_the_discount_factor():
+    prices, enc = [10.0, 12.0, 15.0], fp.TimeIndexState(3)
+    q = fp.train(prices, enc, episodes=2000, gamma=0.5, seed=0)
+    assert q[enc.encode(prices, 0, 0), fp.BUY] == pytest.approx(2.0 + 0.5 * 3.0, abs=1e-3)
+
+
+def test_feature_state_of_known_prices():
+    enc = fp.MarketFeatureState()
+    up, down = np.linspace(100, 150, 25), np.linspace(150, 100, 25)
+    assert enc.encode(up, 24, 0) == (4 * 2 + 1) * 2      # highest momentum bucket, above the average, no share
+    assert enc.encode(down, 24, 1) == 1                  # lowest momentum bucket, below the average, one share
+
+
+def test_buy_and_hold_must_be_affordable():
+    with pytest.raises(ValueError, match="does not cover"):
+        fp.buy_and_hold([150.0, 200.0], initial_cash=100.0)

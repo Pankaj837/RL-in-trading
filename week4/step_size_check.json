@@ -1,0 +1,207 @@
+{
+ "summary": {
+  "buy_and_hold": 17.1,
+  "constant": {
+   "exposure": 0.197,
+   "agent": 5.171
+  },
+  "decaying": {
+   "exposure": 0.619,
+   "agent": 16.555
+  }
+ },
+ "rows": [
+  {
+   "series": 1,
+   "buy_and_hold": 17.64,
+   "constant": {
+    "exposure": 0.135,
+    "agent": 9.89
+   },
+   "decaying": {
+    "exposure": 0.323,
+    "agent": 20.03
+   }
+  },
+  {
+   "series": 2,
+   "buy_and_hold": -37.58,
+   "constant": {
+    "exposure": 0.183,
+    "agent": -22.28
+   },
+   "decaying": {
+    "exposure": 0.57,
+    "agent": -10.79
+   }
+  },
+  {
+   "series": 3,
+   "buy_and_hold": 45.53,
+   "constant": {
+    "exposure": 0.462,
+    "agent": 14.91
+   },
+   "decaying": {
+    "exposure": 0.685,
+    "agent": 28.01
+   }
+  },
+  {
+   "series": 4,
+   "buy_and_hold": 27.1,
+   "constant": {
+    "exposure": 0.024,
+    "agent": 6.98
+   },
+   "decaying": {
+    "exposure": 0.562,
+    "agent": 13.26
+   }
+  },
+  {
+   "series": 5,
+   "buy_and_hold": 81.86,
+   "constant": {
+    "exposure": 0.131,
+    "agent": 5.91
+   },
+   "decaying": {
+    "exposure": 1.0,
+    "agent": 81.86
+   }
+  },
+  {
+   "series": 6,
+   "buy_and_hold": 18.76,
+   "constant": {
+    "exposure": 0.211,
+    "agent": 30.94
+   },
+   "decaying": {
+    "exposure": 0.614,
+    "agent": 16.91
+   }
+  },
+  {
+   "series": 7,
+   "buy_and_hold": -11.09,
+   "constant": {
+    "exposure": 0.052,
+    "agent": -6.07
+   },
+   "decaying": {
+    "exposure": 0.351,
+    "agent": 1.69
+   }
+  },
+  {
+   "series": 8,
+   "buy_and_hold": -16.49,
+   "constant": {
+    "exposure": 0.02,
+    "agent": 2.77
+   },
+   "decaying": {
+    "exposure": 0.606,
+    "agent": -10.49
+   }
+  },
+  {
+   "series": 9,
+   "buy_and_hold": 14.42,
+   "constant": {
+    "exposure": 0.335,
+    "agent": -1.95
+   },
+   "decaying": {
+    "exposure": 0.833,
+    "agent": 17.31
+   }
+  },
+  {
+   "series": 10,
+   "buy_and_hold": -8.1,
+   "constant": {
+    "exposure": 0.124,
+    "agent": -0.86
+   },
+   "decaying": {
+    "exposure": 0.219,
+    "agent": -2.46
+   }
+  },
+  {
+   "series": 11,
+   "buy_and_hold": 23.71,
+   "constant": {
+    "exposure": 0.438,
+    "agent": 11.3
+   },
+   "decaying": {
+    "exposure": 0.514,
+    "agent": 10.36
+   }
+  },
+  {
+   "series": 12,
+   "buy_and_hold": 51.51,
+   "constant": {
+    "exposure": 0.259,
+    "agent": -3.62
+   },
+   "decaying": {
+    "exposure": 0.853,
+    "agent": 39.5
+   }
+  },
+  {
+   "series": 13,
+   "buy_and_hold": -7.02,
+   "constant": {
+    "exposure": 0.414,
+    "agent": 4.44
+   },
+   "decaying": {
+    "exposure": 0.896,
+    "agent": -6.69
+   }
+  },
+  {
+   "series": 14,
+   "buy_and_hold": 3.32,
+   "constant": {
+    "exposure": 0.056,
+    "agent": 7.69
+   },
+   "decaying": {
+    "exposure": 0.61,
+    "agent": 13.99
+   }
+  },
+  {
+   "series": 15,
+   "buy_and_hold": 69.15,
+   "constant": {
+    "exposure": 0.171,
+    "agent": 25.58
+   },
+   "decaying": {
+    "exposure": 0.542,
+    "agent": 45.57
+   }
+  },
+  {
+   "series": 16,
+   "buy_and_hold": 0.17,
+   "constant": {
+    "exposure": 0.139,
+    "agent": -2.9
+   },
+   "decaying": {
+    "exposure": 0.725,
+    "agent": 6.82
+   }
+  }
+ ]
+}

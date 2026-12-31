@@ -53,5 +53,5 @@ Week 3 focused on the mathematical formulation of Reinforcement Learning problem
 ---
 
 ## **Conclusion & Next Steps**
-Week 3 established the theoretical backbone required for advanced reinforcement learning algorithms. The concepts learned here are essential for understanding value iteration, policy iteration, and deep reinforcement learning methods explored later in the project.
+Week 3 established the theoretical backbone required for advanced reinforcement learning algorithms. The concepts learned here are essential for understanding value iteration and the Q-learning agent built later in the project.
 This concludes the content covered up to Week 3 for the midterm report. Further progress and materials will be added in subsequent weeks.
