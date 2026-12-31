@@ -206,6 +206,8 @@ def run_greedy_policy(prices: Sequence[float], encoder, Q: np.ndarray, initial_c
 def buy_and_hold(prices: Sequence[float], initial_cash: float = 10_000.0, start: int = 0) -> EpisodeResult:
     """Buy one share at ``prices[start]`` and hold it to the last price."""
     p = np.asarray(prices, dtype=float).ravel()
+    if initial_cash < p[start]:
+        raise ValueError(f"initial cash {initial_cash:g} does not cover one share at {p[start]:g}")
     values = initial_cash - p[start] + p[start:]
     return EpisodeResult(float(values[-1]), 1, values)
 

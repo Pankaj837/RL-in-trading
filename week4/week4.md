@@ -42,7 +42,7 @@ This week serves as the **final assignment and project milestone**.
 ### **4. Training Process**
 - Agent trained over multiple episodes
 - Q-values updated using the Bellman equation
-- Exploration gradually guides the agent toward profitable actions
+- Exploration lets the agent try every action in every state
 
 ---
 
@@ -64,7 +64,8 @@ This week serves as the **final assignment and project milestone**.
 
 ## **Outcome**
 - Demonstrated how RL can be applied to financial decision-making
-- Showed limitations of tabular Q-learning in noisy markets
+- Showed limitations of tabular Q-learning in noisy markets: in a walk-forward test on five stocks, the agent lost to
+  buy-and-hold in 55 of 70 stock-years (see the [README](../README.md#walk-forward-test-five-stocks-2012-2025))
 - Established a strong foundation for extensions like:
   - Deep Reinforcement Learning
   - Technical indicators

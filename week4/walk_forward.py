@@ -94,6 +94,12 @@ def summarise(rows: list[dict]) -> dict:
             "timing_skill_95ci": [round(float(q), 2) for q in np.percentile(boot, [2.5, 97.5])]}
 
 
+def year_windows(year_of: np.ndarray, year: int) -> tuple[np.ndarray, np.ndarray]:
+    """Masks of the training days (the ``TRAIN_YEARS`` years before ``year``) and of the test days (``year``)."""
+    year_of = np.asarray(year_of)
+    return (year_of >= year - TRAIN_YEARS) & (year_of < year), year_of == year
+
+
 def job(args):
     ticker, year, train_prices, test_prices, episodes = args
     return [{"ticker": ticker, "year": year, **r} for r in evaluate(train_prices, test_prices, episodes=episodes)]
@@ -110,8 +116,8 @@ def main() -> None:
         prices = load_prices(ticker, f"{YEARS[0] - TRAIN_YEARS}-01-01", f"{YEARS[-1] + 1}-01-01")
         year_of, values = prices.index.year, prices.to_numpy()
         for year in YEARS:
-            past = (year_of >= year - TRAIN_YEARS) & (year_of < year)
-            jobs.append((ticker, year, values[past], values[year_of == year], args.episodes))
+            train_days, test_days = year_windows(year_of, year)
+            jobs.append((ticker, year, values[train_days], values[test_days], args.episodes))
     with ProcessPoolExecutor(args.workers) as pool:
         rows = [r for part in pool.map(job, jobs) for r in part]
     summary = summarise(rows)

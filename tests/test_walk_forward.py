@@ -6,7 +6,7 @@ import numpy as np
 import pytest
 
 import walk_forward as wf
-from final_project import MarketFeatureState, run_greedy_policy, train
+from final_project import BUY, HOLD, MarketFeatureState, run_greedy_policy, train
 
 ROOT = Path(__file__).resolve().parent.parent
 
@@ -63,3 +63,49 @@ def test_readme_quotes_the_saved_results():
     trades = summary["all"]["trades"]
     assert f"{trades:.0f} trades a year" in readme
     assert f"about {summary['timing_skill'] / trades:.2f}% per trade" in readme
+    skill = {}
+    for r in saved["rows"]:
+        skill.setdefault((r["ticker"], r["year"]), []).append(r["agent"] - r["same_exposure"])
+    skill = {case: np.mean(values) for case, values in skill.items()}
+    msft = np.mean([v for (ticker, _), v in skill.items() if ticker == "MSFT"])
+    rest = np.mean([v for (ticker, _), v in skill.items() if ticker != "MSFT"])
+    assert f"MSFT {msft:+.1f}, the other four {rest:+.1f} on average" in readme
+    by_year = [np.mean([v for (_, y), v in skill.items() if y == year]) for year in wf.YEARS]
+    half = 2.1604 * np.std(by_year, ddof=1) / np.sqrt(len(by_year))  # t quantile, 13 degrees of freedom
+    assert f"({np.mean(by_year) - half:+.1f} to {np.mean(by_year) + half:+.1f}) includes zero" in readme
+    apple = [r["agent"] for r in saved["rows"] if (r["ticker"], r["year"]) == ("AAPL", 2022)]
+    assert f"{min(apple):+.1f}% to {max(apple):+.1f}% of the share price" in readme
+
+
+def test_readme_quotes_the_step_size_check():
+    saved = json.loads((ROOT / "week4" / "step_size_check.json").read_text(encoding="utf-8"))
+    s = {name: {k: np.mean([r[name][k] for r in saved["rows"]]) for k in ("exposure", "agent")}
+         for name in ("constant", "decaying")}
+    readme = " ".join((ROOT / "README.md").read_text(encoding="utf-8").split())
+    assert f"on only {s['constant']['exposure']:.0%} of days and earned {s['constant']['agent']:.0f}% against" in readme
+    assert f"it held on {s['decaying']['exposure']:.0%} of days and earned {s['decaying']['agent']:.0f}%" in readme
+
+
+def test_year_windows():
+    year_of = np.repeat(np.arange(2008, 2015), 2)
+    train_days, test_days = wf.year_windows(year_of, 2013)
+    assert sorted(set(year_of[train_days])) == [2009, 2010, 2011, 2012]
+    assert set(year_of[test_days]) == {2013}
+
+
+@pytest.mark.parametrize("policy", ["always in", "never in", "learned"])
+def test_evaluate_reports_the_right_percentages(prices, policy, monkeypatch):
+    if policy != "learned":
+        q = np.zeros((MarketFeatureState().n_states, 3))
+        q[:, BUY if policy == "always in" else HOLD] = 1.0
+        monkeypatch.setattr(wf, "train", lambda *a, **k: q)
+    (row,) = wf.evaluate(prices[:300], prices[300:], seeds=(0,), episodes=5)
+    hold = 100 * (prices[-1] / prices[300] - 1)
+    assert row["buy_and_hold"] == pytest.approx(hold, abs=0.006)
+    assert row["same_exposure"] == pytest.approx(row["exposure"] * hold, abs=0.02)
+    if policy != "learned":
+        inside = policy == "always in"
+        assert (row["exposure"], row["trades"]) == (int(inside), int(inside))
+        assert row["agent"] == pytest.approx(hold if inside else 0.0, abs=0.006)
+    else:
+        assert 0 < row["exposure"] < 1

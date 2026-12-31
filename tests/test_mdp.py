@@ -27,3 +27,15 @@ def test_frozen_lake_mdp():
     a3.check_mdp(mdp)
     V, _ = a3.value_iteration(mdp, gamma=0.99)
     assert V[0] == pytest.approx(0.542, abs=1e-3)
+
+
+def test_values_are_discounted():
+    mdp = {0: {"go": [(1.0, 1, 0.0, False)]}, 1: {"go": [(1.0, 2, 1.0, True)]}, 2: {"stay": [(1.0, 2, 0.0, True)]}}
+    V, _ = a3.value_iteration(mdp, gamma=0.9)
+    assert V[1] == pytest.approx(1.0) and V[0] == pytest.approx(0.9)
+
+
+def test_a_terminal_transition_does_not_use_the_next_value():
+    mdp = {0: {"end": [(1.0, 1, 1.0, True)]}, 1: {"go": [(1.0, 0, 5.0, True)]}}
+    V, _ = a3.value_iteration(mdp, gamma=0.9)
+    assert V[0] == pytest.approx(1.0) and V[1] == pytest.approx(5.0)

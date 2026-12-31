@@ -46,27 +46,30 @@ The bandit problem was studied using examples from **Sutton and Barto (Chapters 
 - **UCB** (upper confidence bound, c = 2)  
 - Reward estimation using incremental averaging (constant step size for the optimistic strategy)  
 
-All strategies are implemented in [`work_on_bandits.py`](work_on_bandits.py) and compared on the same 10-armed testbed.
+All strategies are implemented in [`work_on_bandits.py`](work_on_bandits.py) and compared on the same 10-armed testbeds (in every run, all strategies get the same arm means).
 
 ---
 
 ## **Experiments & Observations**  
-Output of `python week2/work_on_bandits.py` (10-armed testbed with arm means drawn from N(0, 1), 200 runs x 1000
-steps, seed 0; metrics averaged over the last 500 steps of each run):
+Output of `python week2/work_on_bandits.py` (10-armed testbed with arm means drawn from N(0, 1), 1000 runs x 1000
+steps, seed 0; metrics averaged over the last 500 steps of each run, reward with its standard error over the runs):
 
 | Strategy | Avg reward | % optimal action |
 |---|---:|---:|
-| Greedy | 0.981 | 27.5% |
-| ε-greedy (ε = 0.01) | 1.312 | 58.9% |
-| ε-greedy (ε = 0.1) | 1.359 | 76.8% |
-| Optimistic greedy (Q1 = 5) | 1.465 | 85.2% |
-| UCB (c = 2) | 1.551 | 84.5% |
+| Greedy | 1.049 ± 0.019 | 38.2% |
+| ε-greedy (ε = 0.01) | 1.282 ± 0.019 | 57.8% |
+| ε-greedy (ε = 0.1) | 1.358 ± 0.017 | 79.4% |
+| Optimistic greedy (Q1 = 5) | 1.485 ± 0.018 | 84.9% |
+| UCB (c = 2) | 1.469 ± 0.018 | 83.8% |
 
 - **Greedy policy** performs well initially but can fail if early estimates are misleading  
 - **Epsilon-greedy policy** achieves better long-term performance due to exploration  
 - Even small exploration (**small ε**) significantly improves average reward  
-- **Optimistic initial values** make the greedy policy try every arm early on; in the last 500 steps it picks the
-  optimal arm about as often as UCB (85.2% vs 84.5%) but earns a lower average reward (1.465 vs 1.551)  
+- **Optimistic initial values** make the greedy policy try every arm early on; in the last 500 steps it does
+  about as well as UCB. Its average reward is 0.017 higher (paired standard error 0.002, because both face the same
+  arms), a real but very small difference  
+- An earlier version of this table showed UCB clearly ahead (1.551 vs 1.465). That was a mistake in the comparison: the
+  strategies did not get the same arms, and UCB's happened to be better  
 
 ---
 
